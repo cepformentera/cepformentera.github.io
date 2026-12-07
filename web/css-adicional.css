@@ -1,0 +1,600 @@
+
+:root {
+ --cep-blau: #004B99;
+    --cep-vermell: #CC142E;
+    --cep-groc: #FECD00;
+    --cep-ocre: #B79D1E;
+    --cep-negre: #000000;
+    --cep-blanc: #FFFFFF;
+    --cep-blau-clar: #E3EEF8;
+}
+
+/* Caixes de la graella de portada */
+.box-title {
+    background-color: var(--cep-blau);
+}
+
+.box-description {
+    background-color: var(--cep-ocre);
+}
+
+/* Icones de la graella (capçalera): fons gris clar, icona ocre, text blau; en passar-hi, blau */
+.icon-box .topicons button {
+    background-color: #EDEFF3 !important;
+    border: 0 !important;
+    box-shadow: inset -1px -1px 0 #FFFFFF;
+    transition: background-color .18s cubic-bezier(.16,1,.3,1), color .18s cubic-bezier(.16,1,.3,1);
+}
+.icon-box .topicons button::before {
+    color: #8A7414 !important;
+}
+.icon-box .topicons button .text_icon {
+    font-size: 12px !important;
+    line-height: 1.15 !important;
+    font-weight: 600;
+    margin-top: 2px;
+}
+.icon-box #icon-11, .icon-box #icon-11 .text_icon,
+.icon-box #icon-12, .icon-box #icon-12 .text_icon,
+.icon-box #icon-13, .icon-box #icon-13 .text_icon,
+.icon-box #icon-21, .icon-box #icon-21 .text_icon,
+.icon-box #icon-22, .icon-box #icon-22 .text_icon,
+.icon-box #icon-23, .icon-box #icon-23 .text_icon {
+    color: #003570 !important;
+}
+.icon-box .topicons button:hover,
+.icon-box .topicons button:focus-visible {
+    background-color: #003570 !important;
+}
+.icon-box #icon-11:hover, .icon-box #icon-11:hover .text_icon, .icon-box #icon-11:focus-visible .text_icon,
+.icon-box #icon-12:hover, .icon-box #icon-12:hover .text_icon, .icon-box #icon-12:focus-visible .text_icon,
+.icon-box #icon-13:hover, .icon-box #icon-13:hover .text_icon, .icon-box #icon-13:focus-visible .text_icon,
+.icon-box #icon-21:hover, .icon-box #icon-21:hover .text_icon, .icon-box #icon-21:focus-visible .text_icon,
+.icon-box #icon-22:hover, .icon-box #icon-22:hover .text_icon, .icon-box #icon-22:focus-visible .text_icon,
+.icon-box #icon-23:hover, .icon-box #icon-23:hover .text_icon, .icon-box #icon-23:focus-visible .text_icon {
+    color: #FFFFFF !important;
+}
+.icon-box .topicons button:hover::before,
+.icon-box .topicons button:focus-visible::before {
+    color: #E9D77A !important;
+}
+.icon-box .topicons button:focus-visible {
+    outline: 3px solid #B79D1E;
+    outline-offset: -3px;
+}
+@media (prefers-reduced-motion: reduce) {
+    .icon-box .topicons button { transition: none; }
+}
+
+#header div.row > div.columns .box-content-grid #search-panel {
+    display: none;
+    background-color: var(--cep-blau-clar);
+    width: 100%;
+    padding: 0.5em;
+    height: 3em;
+}
+
+/* Títols i enllaços */
+h1, h2, h3, h4, h5, h6, a, .dropDown.dashicons {
+    color: var(--cep-blau) !important;
+}
+
+/* Menú */
+.menu-link, .sub-menu-link {
+    color: var(--cep-ocre) !important;
+}
+
+#menu-panel {
+    border-bottom: 2px solid var(--cep-ocre);
+}
+
+#menu-panel .menu-item {
+    border-right: 2px solid var(--cep-ocre) !important;
+}
+
+/* Metadades de les entrades */
+.entry-comments, .entry-categories > a, .entry-tags > a {
+    color: var(--cep-negre) !important;
+}
+
+.entry-comments:before, .entry-categories:before, .entry-tags:before {
+    color: var(--cep-negre);
+}
+
+/* Peu de pàgina */
+#footer {
+    background-color: #ABA7A7;
+    color: var(--cep-blau);
+}
+
+#footer a {
+    color: var(--cep-blau);
+}
+
+#footer .button {
+    color: var(--cep-blau) !important;
+}
+
+.button {
+    color: var(--cep-blau) !important;
+}
+
+/* ===== Maquetació de la portada (CEP Formentera, octubre 2026) ===== */
+/* Columna esquerra més estreta (2/12), central 7/12 i dreta més ampla (3/12) */
+@media only screen and (min-width: 64.063em) {
+    #contingut_central_frontpage { width: 58.3333%; left: 16.6667%; }
+    #sidebar-frontpage { width: 16.6667%; right: 58.3333%; }
+    #sidebar-frontpage-2 { width: 25%; }
+}
+
+/* Logos de la columna dreta: més grans, centrats i amb aire */
+#sidebar-frontpage-2 .widget_media_image { margin: 0 0 1.1rem; text-align: center; }
+#sidebar-frontpage-2 .widget_media_image img { width: 100%; max-width: 300px; height: auto; transition: transform .2s ease; }
+#sidebar-frontpage-2 .widget_media_image a:hover img { transform: translateY(-2px); }
+
+/* Els dos espais en blanc passen a ser separadors entre blocs de logos */
+#media_image-36 img, #media_image-37 img { display: none; }
+#media_image-36, #media_image-37 { border-top: 2px solid var(--cep-ocre); margin: 1.4rem 0 !important; }
+
+/* ===== Guies docents (pàgines amb el grup .cepg) ===== */
+.cepg { --b:#004B99; --b2:#003570; --bs:#E3EEF8; --g:#B79D1E; --gs:#F6F0D6; --ink:#14233A; --mut:#4A5A72; --line:#D9E2EE; font-size:1.02rem; color:var(--ink); }
+.cepg .i-sol { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2'/%3E%3Cpath d='M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z'/%3E%3Cpath d='M9 14l2 2l4 -4'/%3E%3C/svg%3E"); }
+.cepg .i-conf { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6'/%3E%3Cpath d='M16 3v4'/%3E%3Cpath d='M8 3v4'/%3E%3Cpath d='M4 11h16'/%3E%3Cpath d='M15 19l2 2l4 -4'/%3E%3C/svg%3E"); }
+.cepg .i-moo { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10z'/%3E%3Cpath d='M7 20h10'/%3E%3Cpath d='M9 16v4'/%3E%3Cpath d='M15 16v4'/%3E%3C/svg%3E"); }
+.cepg .i-cert { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 15m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0'/%3E%3Cpath d='M13 17.5v4.5l2 -1.5l2 1.5v-4.5'/%3E%3Cpath d='M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73'/%3E%3Cpath d='M6 9l12 0'/%3E%3Cpath d='M6 12l3 0'/%3E%3Cpath d='M6 15l2 0'/%3E%3C/svg%3E"); }
+.cepg .i-efec { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 20l10 0'/%3E%3Cpath d='M6 6l6 -1l6 1'/%3E%3Cpath d='M12 3l0 17'/%3E%3Cpath d='M9 12l-3 -6l-3 6a3 3 0 0 0 6 0'/%3E%3Cpath d='M21 12l-3 -6l-3 6a3 3 0 0 0 6 0'/%3E%3C/svg%3E"); }
+.cepg .cepg-ico, .cepg .cepg-nav a::before, .cepg .cepg-h::after, .cepg .cepg-note::before, .cepg .cepg-src a::after, .cepg .cepg-contact::before { content:""; display:inline-block; background:currentColor; -webkit-mask:var(--ic) center/contain no-repeat; mask:var(--ic) center/contain no-repeat; }
+
+/* Capçalera de la pàgina */
+.cepg .cepg-hero { background:var(--b); color:#fff; border-radius:16px; padding:clamp(1.25rem,3vw,2rem); margin:0 0 2.5rem; position:relative; overflow:hidden; }
+.cepg .cepg-hero::after { content:""; position:absolute; right:-70px; top:-70px; width:200px; height:200px; border-radius:50%; background:var(--g); opacity:.95; }
+.cepg .cepg-hero-lead { color:#fff; font-size:1.15rem; line-height:1.55; max-width:44ch; margin:0 0 1.4rem; position:relative; z-index:1; }
+.cepg .cepg-nav { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(118px,1fr)); gap:.6rem; position:relative; z-index:1; }
+.cepg .cepg-nav li { margin:0; }
+.cepg .cepg-nav a { display:flex; flex-direction:column; gap:.55rem; height:100%; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.28); border-radius:12px; padding:.85rem; color:#fff !important; text-decoration:none; font-weight:700; line-height:1.25; transition:background .2s, transform .2s; }
+.cepg .cepg-nav a:hover { background:rgba(255,255,255,.2); transform:translateY(-2px); }
+.cepg .cepg-nav a::before { width:26px; height:26px; color:var(--g); }
+.cepg .cepg-nav-n { display:none; }
+
+/* Seccions */
+.cepg .cepg-sec { margin:0 0 3rem; scroll-margin-top:90px; }
+.cepg .cepg-h { display:flex; align-items:center; gap:.75rem; font-size:1.65rem !important; color:var(--b) !important; margin:0 0 1.2rem !important; padding-bottom:.7rem; border-bottom:2px solid var(--line); }
+.cepg .cepg-h::after { width:30px; height:30px; margin-left:auto; color:var(--g); }
+.cepg .cepg-h-n { flex:none; width:44px; height:44px; border-radius:50%; background:var(--g); color:#1B1703; display:grid; place-items:center; font-size:1.3rem; font-weight:800; }
+.cepg .cepg-intro { color:var(--mut); margin:-.4rem 0 1rem; }
+
+/* Passos */
+.cepg .cepg-steps { list-style:none; counter-reset:pas; margin:0 0 1.2rem !important; padding:0 !important; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; position:relative; }
+.cepg .cepg-steps::before { content:""; position:absolute; left:8%; right:8%; top:22px; border-top:2px dashed var(--b); opacity:.45; }
+.cepg .cepg-steps li { counter-increment:pas; position:relative; margin:0; background:#fff; border:1px solid var(--line); border-radius:14px; padding:3.4rem 1rem 1.1rem; color:var(--mut); line-height:1.5; box-shadow:0 1px 2px rgba(0,40,90,.05), 0 10px 24px -16px rgba(0,40,90,.35); transition:transform .25s, box-shadow .25s; }
+.cepg .cepg-steps li:hover { transform:translateY(-3px); box-shadow:0 2px 4px rgba(0,40,90,.06), 0 16px 30px -16px rgba(0,40,90,.45); }
+.cepg .cepg-steps li::before { content:counter(pas); position:absolute; top:0; left:50%; transform:translate(-50%,-0%); margin-top:.1rem; width:44px; height:44px; border-radius:50%; background:var(--b); color:#fff; display:grid; place-items:center; font-weight:800; font-size:1.15rem; box-shadow:0 0 0 5px #fff; }
+.cepg .cepg-steps li strong { display:block; color:var(--ink); font-size:1.05rem; margin-bottom:.35rem; text-align:center; }
+.cepg .cepg-path { display:inline-block; background:var(--bs); color:var(--b2); font-weight:700; font-size:.92em; border-radius:6px; padding:.05rem .45rem; margin:.1rem 0; white-space:nowrap; }
+
+/* Captures */
+.cepg .cepg-shot { margin:0 0 1.2rem; }
+.cepg .cepg-shot img { border-radius:12px; border:1px solid var(--line); box-shadow:0 12px 28px -18px rgba(0,40,90,.45); max-width:520px; width:100%; display:block; margin:0 auto; }
+.cepg .cepg-shot figcaption { text-align:center; color:var(--mut); font-size:.9rem; margin-top:.6rem; }
+
+/* Notes i fonts */
+.cepg .cepg-note { position:relative; padding-left:2.9rem !important; display:block !important; --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0'/%3E%3Cpath d='M12 9h.01'/%3E%3Cpath d='M11 12h1v4h1'/%3E%3C/svg%3E"); display:flex; gap:.7rem; align-items:flex-start; background:var(--gs); border-radius:12px; padding:.9rem 1rem; margin:0 0 .9rem; line-height:1.5; }
+.cepg .cepg-note::before { position:absolute; left:1rem; top:.95rem; width:22px; height:22px; color:#7A6610; }
+.cepg .cepg-note strong { color:#5E4F0A; }
+.cepg .cepg-src { --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6'/%3E%3Cpath d='M11 13l9 -9'/%3E%3Cpath d='M15 4h5v5'/%3E%3C/svg%3E"); display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; font-size:.85rem; margin:0; }
+.cepg .cepg-src > span { font-weight:700; color:var(--mut); text-transform:uppercase; letter-spacing:.05em; font-size:.75rem; margin-right:.2rem; }
+.cepg .cepg-src a { display:inline-flex; align-items:center; gap:.35rem; border:1px solid var(--line); border-radius:999px; padding:.25rem .7rem; text-decoration:none; color:var(--b) !important; background:#fff; transition:border-color .2s, background .2s; }
+.cepg .cepg-src a:hover { border-color:var(--b); background:var(--bs); }
+.cepg .cepg-src a::after { width:13px; height:13px; }
+
+/* Targetes d'efectes */
+.cepg .cepg-cards { list-style:none; margin:0 0 1.2rem !important; padding:0 !important; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+.cepg .cepg-cards li { margin:0; background:var(--bs); border-radius:14px; padding:1.1rem; color:var(--ink); line-height:1.5; }
+.cepg .cepg-cards li strong { display:block; color:var(--b); font-size:1.08rem; margin-bottom:.35rem; }
+.cepg .cepg-cards li:last-child { background:var(--b); color:#fff; }
+.cepg .cepg-cards li:last-child strong { color:#fff; }
+
+/* Contacte i revisió */
+.cepg .cepg-contact { --ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z'/%3E%3Cpath d='M3 7l9 6l9 -6'/%3E%3C/svg%3E"); display:flex; align-items:center; gap:.7rem; flex-wrap:wrap; border:2px solid var(--b); border-radius:14px; padding:1rem 1.2rem; font-size:1.1rem; margin:0 0 1rem; }
+.cepg .cepg-contact::before { width:26px; height:26px; color:var(--b); }
+.cepg .cepg-rev { color:var(--mut); font-size:.85rem; }
+
+/* Entrada suau en carregar la pàgina */
+@media (prefers-reduced-motion: no-preference) {
+  .cepg .cepg-steps li, .cepg .cepg-cards li, .cepg .cepg-nav li { animation: cepgIn .6s cubic-bezier(.16,1,.3,1) both; }
+  .cepg .cepg-steps li:nth-child(2), .cepg .cepg-cards li:nth-child(2), .cepg .cepg-nav li:nth-child(2) { animation-delay:.08s; }
+  .cepg .cepg-steps li:nth-child(3), .cepg .cepg-cards li:nth-child(3), .cepg .cepg-nav li:nth-child(3) { animation-delay:.16s; }
+  .cepg .cepg-nav li:nth-child(4) { animation-delay:.24s; }
+  .cepg .cepg-nav li:nth-child(5) { animation-delay:.32s; }
+}
+@keyframes cepgIn { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
+
+/* Mòbil */
+@media (max-width: 760px) {
+  .cepg .cepg-steps, .cepg .cepg-cards { grid-template-columns:1fr; }
+  .cepg .cepg-steps::before { display:none; }
+  .cepg .cepg-h { font-size:1.35rem !important; }
+  .cepg .cepg-hero::after { width:110px; height:110px; right:-55px; top:-55px; }
+  .cepg .cepg-hero-lead { padding-right:2.2rem; }
+}
+
+/* ===== Capçalera viva: fotos que van passant ===== */
+@media (prefers-reduced-motion: no-preference) {
+  .CoverImage.FlexEmbed--3by1 { animation: cepSlides 16s ease-in-out infinite; background-size: cover !important; background-position: center !important; }
+}
+@keyframes cepSlides {
+  0%, 42% { background-image: url("https://cepformentera.caib.es/wp-content/uploads/sites/91/2026/10/slide1.jpg"); }
+  50%, 92% { background-image: url("https://cepformentera.caib.es/wp-content/uploads/sites/91/2026/10/slide2.jpg"); }
+  100% { background-image: url("https://cepformentera.caib.es/wp-content/uploads/sites/91/2026/10/slide1.jpg"); }
+}
+
+/* ===== Columna esquerra de portada: accés ràpid ===== */
+#sidebar-frontpage .q-guies { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2'/%3E%3Cpath d='M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z'/%3E%3Cpath d='M9 14l2 2l4 -4'/%3E%3C/svg%3E"); }
+#sidebar-frontpage .q-form { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6'/%3E%3Cpath d='M16 3v4'/%3E%3Cpath d='M8 3v4'/%3E%3Cpath d='M4 11h16'/%3E%3Cpath d='M15 19l2 2l4 -4'/%3E%3C/svg%3E"); }
+#sidebar-frontpage .q-moo { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10z'/%3E%3Cpath d='M7 20h10'/%3E%3Cpath d='M9 16v4'/%3E%3Cpath d='M15 16v4'/%3E%3C/svg%3E"); }
+#sidebar-frontpage .q-portal { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v10a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z'/%3E%3Cpath d='M9 10m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0'/%3E%3Cpath d='M15 8l2 0'/%3E%3Cpath d='M15 12l2 0'/%3E%3Cpath d='M7 16l10 0'/%3E%3C/svg%3E"); }
+#sidebar-frontpage .cepq { display: grid; gap: .45rem; margin: 0 0 1.4rem; }
+#sidebar-frontpage .cepq-t { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #7A6610; margin: 0 0 .2rem; }
+#sidebar-frontpage .cepq-a { display: flex; align-items: center; gap: .55rem; background: #E3EEF8; color: #003570 !important; font-weight: 700; font-size: .92rem; line-height: 1.2; text-decoration: none !important; border-radius: 10px; padding: .65rem .7rem; transition: background .2s, color .2s, transform .2s; }
+#sidebar-frontpage .cepq-a::before { content: ""; flex: none; width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--ic) center/contain no-repeat; mask: var(--ic) center/contain no-repeat; }
+#sidebar-frontpage .cepq-a:hover { background: #004B99; color: #fff !important; transform: translateX(2px); }
+#sidebar-frontpage .cepq-c { border-top: 2px solid #B79D1E; padding-top: .8rem; font-size: .88rem; line-height: 1.45; color: #14233A; }
+#sidebar-frontpage .cepq-c p { margin: 0 0 .5rem; }
+
+/* Font interna a les guies */
+.cepg .cepg-src .cepg-src-int { font-style: normal; color: var(--mut); border: 1px dashed var(--line); border-radius: 999px; padding: .25rem .7rem; }
+
+
+/* ============================================
+   Columna dreta: logos uniformes i blocs (oct. 2026)
+   ============================================ */
+#sidebar-frontpage-inner .widget_media_image{margin:0 0 18px;padding:0;text-align:center;border:0}
+#sidebar-frontpage-inner .widget_media_image a{display:inline-block;padding:6px 8px;border-radius:6px;transition:background-color .2s}
+#sidebar-frontpage-inner .widget_media_image a:hover,#sidebar-frontpage-inner .widget_media_image a:focus-visible{background:#f1f4f9}
+#sidebar-frontpage-inner .widget_media_image img{height:60px!important;width:auto!important;max-width:100%;object-fit:contain}
+#sidebar-frontpage-inner #media_image-26 img{height:76px!important}
+#sidebar-frontpage-inner #media_image-26::before,#sidebar-frontpage-inner #media_image-30::before{display:block;margin:0 0 12px;padding-top:14px;border-top:2px solid #b79d1e;font:600 13px/1.2 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#004b99;text-align:left}
+#sidebar-frontpage-inner #media_image-26::before{content:"Institucions";border-top:0;padding-top:0}
+#sidebar-frontpage-inner #media_image-30::before{content:"Xarxa de formació";margin-top:8px}
+
+/* Portada: el vídeo mana, la franja de sota acompanya */
+.cepv-home .vid{margin-bottom:0}
+.cepv-home .band{padding:14px 20px!important;align-items:center}
+.cepv-home .band h2{font-size:26px!important;line-height:1.1!important;margin:0 0 4px!important}
+.cepv-home .band h2 span{font-size:inherit!important}
+.cepv-home .band p{font-size:14px;margin:0;opacity:.9}
+.cepv-home .band a.btn{background:transparent!important;color:#fff!important;border:2px solid #b79d1e!important;font-size:15px!important;padding:8px 16px!important}
+.cepv-home .band a.btn:hover,.cepv-home .band a.btn:focus-visible{background:#b79d1e!important;color:#004b99!important}
+
+#sidebar-frontpage-inner #media_image-26::before,#sidebar-frontpage-inner #media_image-30::before{padding-left:8px;padding-right:8px}
+#sidebar-frontpage-inner .widget_media_image{margin-bottom:10px}
+
+
+/* Accés ràpid: icones noves (oct. 2026) */
+#sidebar-frontpage .q-eina { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2019a9%209%200%200%201%209%200a9%209%200%200%201%209%200%22%2F%3E%3Cpath%20d%3D%22M3%206a9%209%200%200%201%209%200a9%209%200%200%201%209%200%22%2F%3E%3Cpath%20d%3D%22M3%206v13%22%2F%3E%3Cpath%20d%3D%22M12%206v13%22%2F%3E%3Cpath%20d%3D%22M21%206v13%22%2F%3E%3C%2Fsvg%3E"); }
+#sidebar-frontpage .q-eines { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%2214%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2214%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M14%207h6%22%2F%3E%3Cpath%20d%3D%22M17%204v6%22%2F%3E%3C%2Fsvg%3E"); }
+#sidebar-frontpage .q-res { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%225%22%20width%3D%2216%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%203v4%22%2F%3E%3Cpath%20d%3D%22M8%203v4%22%2F%3E%3Cpath%20d%3D%22M4%2011h16%22%2F%3E%3Cpath%20d%3D%22M8%2015h2v2H8z%22%2F%3E%3C%2Fsvg%3E"); }
+
+/* Targetes de les guies: enllaços visibles també a la targeta fosca */
+.cepg-cards li a { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.cepg-cards li:last-child a { color: #fff !important; }
+
+
+/* Aula del Futur: foto a amplada completa */
+.page-id-3077 .cepg-shot img { max-width: 100% !important; width: 100%; height: auto; border-radius: 12px; }
+
+
+/* Accessos directes a les pàgines interiors (barra esquerra) */
+#sidebar .q-guies { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2'/%3E%3Cpath d='M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z'/%3E%3Cpath d='M9 14l2 2l4 -4'/%3E%3C/svg%3E"); }
+#sidebar .q-form { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11.5 21h-5.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6'/%3E%3Cpath d='M16 3v4'/%3E%3Cpath d='M8 3v4'/%3E%3Cpath d='M4 11h16'/%3E%3Cpath d='M15 19l2 2l4 -4'/%3E%3C/svg%3E"); }
+#sidebar .q-moo { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10z'/%3E%3Cpath d='M7 20h10'/%3E%3Cpath d='M9 16v4'/%3E%3Cpath d='M15 16v4'/%3E%3C/svg%3E"); }
+#sidebar .q-portal { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v10a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z'/%3E%3Cpath d='M9 10m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0'/%3E%3Cpath d='M15 8l2 0'/%3E%3Cpath d='M15 12l2 0'/%3E%3Cpath d='M7 16l10 0'/%3E%3C/svg%3E"); }
+#sidebar .cepq { display: grid; gap: .45rem; margin: 0 0 1.4rem; }
+#sidebar .cepq-t { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #7A6610; margin: 0 0 .2rem; }
+#sidebar .cepq-a { display: flex; align-items: center; gap: .55rem; background: #E3EEF8; color: #003570 !important; font-weight: 700; font-size: .92rem; line-height: 1.2; text-decoration: none !important; border-radius: 10px; padding: .65rem .7rem; transition: background .2s, color .2s, transform .2s; }
+#sidebar .cepq-a::before { content: ""; flex: none; width: 20px; height: 20px; background: currentColor; -webkit-mask: var(--ic) center/contain no-repeat; mask: var(--ic) center/contain no-repeat; }
+#sidebar .cepq-a:hover { background: #004B99; color: #fff !important; transform: translateX(2px); }
+#sidebar .cepq-c { border-top: 2px solid #B79D1E; padding-top: .8rem; font-size: .88rem; line-height: 1.45; color: #14233A; }
+#sidebar .cepq-c p { margin: 0 0 .5rem; }
+#sidebar .q-eina { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2019a9%209%200%200%201%209%200a9%209%200%200%201%209%200%22%2F%3E%3Cpath%20d%3D%22M3%206a9%209%200%200%201%209%200a9%209%200%200%201%209%200%22%2F%3E%3Cpath%20d%3D%22M3%206v13%22%2F%3E%3Cpath%20d%3D%22M12%206v13%22%2F%3E%3Cpath%20d%3D%22M21%206v13%22%2F%3E%3C%2Fsvg%3E"); }
+#sidebar .q-eines { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%2214%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2214%22%20width%3D%226%22%20height%3D%226%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M14%207h6%22%2F%3E%3Cpath%20d%3D%22M17%204v6%22%2F%3E%3C%2Fsvg%3E"); }
+#sidebar .q-res { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%225%22%20width%3D%2216%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%203v4%22%2F%3E%3Cpath%20d%3D%22M8%203v4%22%2F%3E%3Cpath%20d%3D%22M4%2011h16%22%2F%3E%3Cpath%20d%3D%22M8%2015h2v2H8z%22%2F%3E%3C%2Fsvg%3E"); }
+#sidebar .cepq-c { font-size: .9rem; }
+
+
+/* Columna dreta: altres institucions (enllaços de text) */
+#sidebar-frontpage-inner .cep-inst { margin: 8px 0 18px; padding-top: 14px; border-top: 2px solid #b79d1e; }
+#sidebar-frontpage-inner .cep-inst-t { margin: 0 0 10px; padding: 0 8px; font: 600 13px/1.2 "Barlow Condensed","Arial Narrow",sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #004b99; }
+#sidebar-frontpage-inner .cep-inst ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+#sidebar-frontpage-inner .cep-inst li { margin: 0; }
+#sidebar-frontpage-inner .cep-inst a { display: block; padding: 8px 8px 0; border-radius: 6px; font-weight: 700; font-size: 15px; color: #004b99; text-decoration: none; }
+#sidebar-frontpage-inner .cep-inst span { display: block; padding: 0 8px 8px; font-size: 13px; color: #555; }
+#sidebar-frontpage-inner .cep-inst li:hover, #sidebar-frontpage-inner .cep-inst li:focus-within { background: #f1f4f9; border-radius: 6px; }
+#sidebar-frontpage-inner .cep-inst a:focus-visible { outline: 2px solid #004b99; outline-offset: 2px; }
+
+
+/* Accessos directes: botons d'acció (oct. 2026) */
+#sidebar-frontpage .q-itin, #sidebar .q-itin { --ic: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%207l6-3l6%203l6-3v13l-6%203l-6-3l-6%203z%22%2F%3E%3Cpath%20d%3D%22M9%204v13%22%2F%3E%3Cpath%20d%3D%22M15%207v13%22%2F%3E%3C%2Fsvg%3E"); }
+#sidebar-frontpage .cepq-a::after, #sidebar .cepq-a::after { content: "\2192"; margin-left: auto; padding-left: .4rem; font-weight: 700; transition: transform .2s; }
+#sidebar-frontpage .cepq-a:hover::after, #sidebar-frontpage .cepq-a:focus-visible::after, #sidebar .cepq-a:hover::after, #sidebar .cepq-a:focus-visible::after { transform: translateX(3px); }
+#sidebar-frontpage .cepq-a:focus-visible, #sidebar .cepq-a:focus-visible { outline: 2px solid #004b99; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { #sidebar-frontpage .cepq-a::after, #sidebar .cepq-a::after { transition: none; } }
+
+
+/* Accés destacat: Nous a Formentera (oct. 2026) */
+.cep-nou{position:relative;display:block;min-height:260px;margin:0 0 1.3rem;border-radius:16px;overflow:hidden;isolation:isolate;color:#fff!important;text-decoration:none!important;box-shadow:0 12px 28px rgba(0,53,112,.25);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.cep-nou-img{position:absolute;inset:0;z-index:-2;background:url("https://cepformentera.caib.es/wp-content/uploads/sites/91/2026/10/carrusel-02-far-de-la-mola.jpg") 62% center/cover no-repeat;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.cep-nou::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,53,112,.05) 0%,rgba(0,53,112,.45) 38%,rgba(0,40,88,.94) 100%)}
+.cep-nou::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;z-index:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-18deg);animation:cepnou-sheen 1.6s .8s ease-out 1 both;pointer-events:none}
+@keyframes cepnou-sheen{from{left:-60%}to{left:130%}}
+.cep-nou-tx{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:.35rem;min-height:260px;padding:1.1rem 1.05rem 1.15rem}
+.cep-nou-k{align-self:flex-start;font-size:.7rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#003570;background:#FECD00;border-radius:999px;padding:.22rem .6rem}
+.cep-nou-t{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-size:1.75rem;font-weight:700;line-height:1.02;letter-spacing:.005em;text-shadow:0 2px 12px rgba(0,30,70,.35)}
+.cep-nou-d{font-size:.9rem;line-height:1.35;color:rgba(255,255,255,.92)}
+.cep-nou-b{align-self:flex-start;display:inline-flex;align-items:center;gap:.4rem;margin-top:.45rem;padding:.55rem 1rem;border-radius:999px;background:#FECD00;color:#003570;font-weight:700;font-size:.95rem;box-shadow:0 0 0 0 rgba(254,205,0,.55);animation:cepnou-pulse 2.6s 2.2s ease-out 2}
+.cep-nou-b span{transition:transform .25s}
+@keyframes cepnou-pulse{0%{box-shadow:0 0 0 0 rgba(254,205,0,.55)}70%{box-shadow:0 0 0 12px rgba(254,205,0,0)}100%{box-shadow:0 0 0 0 rgba(254,205,0,0)}}
+.cep-nou:hover,.cep-nou:focus-visible{transform:translateY(-3px);box-shadow:0 18px 36px rgba(0,53,112,.32)}
+.cep-nou:hover .cep-nou-img,.cep-nou:focus-visible .cep-nou-img{transform:scale(1.12)}
+.cep-nou:hover .cep-nou-b span,.cep-nou:focus-visible .cep-nou-b span{transform:translateX(4px)}
+.cep-nou:focus-visible{outline:3px solid #FECD00;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.cep-nou,.cep-nou-img,.cep-nou-b span{transition:none}.cep-nou::after,.cep-nou-b{animation:none}}
+
+.cep-nou{container-type:inline-size}
+.cep-nou-t{font-size:clamp(1.15rem,13cqi,1.8rem);overflow-wrap:anywhere;hyphens:auto}
+.cep-nou-tx{padding:clamp(.75rem,7cqi,1.15rem)}
+.cep-nou-d{font-size:clamp(.8rem,7cqi,.92rem)}
+.cep-nou-b{font-size:clamp(.82rem,7.5cqi,.95rem);padding:.5rem clamp(.7rem,6cqi,1rem)}
+
+/* === Pàgina L'equip (cepe) === */
+.cepe-team{display:grid;grid-template-columns:1fr;gap:18px;margin:8px 0}
+.cepe-p{background:#fff;border:1px solid #DCE5F0;border-radius:14px;box-shadow:0 1px 2px rgba(0,53,112,.05)}
+.cepe-b{padding:22px 26px 24px}
+.cepe .cepe-hd{display:flex;align-items:center;gap:18px;margin:0 0 14px}
+.cepe .cepe-av{flex:0 0 96px;width:96px;height:96px;margin:0!important;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px #fff,0 0 0 5px #FECD00}
+.cepe .cepe-av img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;display:block;margin:0!important;border:0!important}
+.cepe .cepe-role{font-size:.9rem;color:#6E5D10;font-weight:600;margin:4px 0 0;line-height:1.35}
+.cepe .cepe-b h3{color:#003570;font-size:1.3rem;line-height:1.25;margin:0;font-weight:700}
+.cepe .cepe-bio{font-size:.95rem;line-height:1.55;color:#33415c;margin:0 0 14px}
+.cepe .cepe-k{font-size:.9rem;font-weight:700;color:#003570;margin:0 0 6px}
+.cepe .cepe-f{margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.cepe .cepe-f li{position:relative;padding-left:18px;font-size:.93rem;line-height:1.5;margin:0 0 6px;color:#1f2a44;list-style:none}
+.cepe .cepe-f li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:#FECD00}
+.cepe .cepe-f a{color:#004B99;font-weight:600}
+.cepe .cepe-tags{display:flex;flex-wrap:wrap;gap:6px;margin:0!important;padding:0!important;list-style:none!important}
+.cepe .cepe-tags li{font-size:.76rem;padding:4px 10px;border-radius:999px;background:#EEF3F9;color:#003570;border:1px solid #D6E2F0;margin:0;list-style:none}
+.cepe .cepg-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.cepe-contact{margin:8px 0 0;padding:18px 22px;border-radius:14px;background:#003570;color:#fff}
+.cepe-contact p{margin:0 0 6px;color:#fff;font-size:.95rem;line-height:1.55}
+.cepe-contact p:last-child{margin:0}
+.cepe .cepe-contact a,.cepe .cepe-contact a:visited{color:#FECD00!important;font-weight:600;text-decoration:underline}
+@media (max-width:640px){.cepe .cepg-cards{grid-template-columns:1fr!important}.cepe .cepe-av{flex-basis:76px;width:76px;height:76px}.cepe-b{padding:18px}}
+
+
+/* L'equip: línia de contacte */
+.cepe .cepe-mail{margin:8px 0 0;line-height:1}.cepe .cepe-mail a{display:inline-flex;align-items:center;gap:7px;padding:5px 11px 5px 9px;border-radius:999px;background:#F2F6FB;border:1px solid #D6E2F0;color:#004B99!important;font-size:.84rem;font-weight:500;text-decoration:none!important;transition:background-color .2s ease,border-color .2s ease}.cepe .cepe-mail a::before{content:'';width:15px;height:15px;flex:none;background:#004B99;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z'/%3E%3Cpath d='M3 7l9 6l9 -6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z'/%3E%3Cpath d='M3 7l9 6l9 -6'/%3E%3C/svg%3E") center/contain no-repeat}.cepe .cepe-mail a:hover,.cepe .cepe-mail a:focus-visible{background:#FFF6CC;border-color:#FECD00}.cepe .cepe-mail a:focus-visible{outline:2px solid #004B99;outline-offset:2px}@media (prefers-reduced-motion:reduce){.cepe .cepe-mail a{transition:none}}
+.cepe .cepe-mail{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}.cepe .cepe-cc{font-size:.78rem;color:#5B6B82;line-height:1.3}
+
+/* === Mapa de centres (cepm) === */
+.cepm .cepm-lead{font-size:1.05rem;line-height:1.55;color:#33415c;max-width:68ch;margin:0 0 18px}
+.cepm-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.cepm-chip{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid #D6E2F0;background:#fff;color:#003570;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;transition:background-color .2s ease,border-color .2s ease}
+.cepm-chip::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c,#004B99)}
+.cepm-chip:first-child::before{display:none}
+.cepm-chip:hover{border-color:#004B99}
+.cepm-chip.is-on{background:#003570;border-color:#003570;color:#fff}
+.cepm-chip:focus-visible,.cepm-see:focus-visible{outline:2px solid #004B99;outline-offset:2px}
+.cepm-wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+.cepm-map{height:560px;border-radius:14px;border:1px solid #DCE5F0;overflow:hidden;z-index:0;background:#E3EBF5}
+.cepm-list{list-style:none!important;margin:0!important;padding:0!important;display:grid;gap:10px;max-height:560px;overflow:auto;padding-right:4px!important}
+.cepm-it{position:relative;background:#fff;border:1px solid #DCE5F0;border-radius:12px;padding:12px 14px 12px 18px;margin:0;list-style:none}
+.cepm-it::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:4px;border-radius:0 3px 3px 0;background:var(--c)}
+.cepm-it[hidden]{display:none}
+.cepm-tag{display:block;font-size:.76rem;font-weight:600;color:#5B6B82;margin:0 0 2px}
+.cepm-n{display:block;color:#003570;font-size:1rem;line-height:1.3}
+.cepm-o{display:block;font-size:.82rem;color:#6E5D10;font-weight:600;margin-top:2px}
+.cepm-a{display:block;font-size:.88rem;color:#33415c;margin-top:4px;line-height:1.4}
+.cepm-act{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.85rem;align-items:center}
+.cepm-act a{color:#004B99;font-weight:600}
+.cepm-see{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#004B99;text-decoration:underline;cursor:pointer}
+.cepm-pend{color:#5B6B82;font-style:italic}
+.cepm-note{font-size:.84rem;color:#5B6B82;margin:14px 0 0}
+.cepm-pop{display:grid;gap:8px;min-width:180px}
+.cepm-pi strong{display:block;color:#003570;font-size:.92rem}
+.cepm-pi span{display:block;font-size:.8rem;color:#33415c}
+@media (max-width:900px){.cepm-wrap{grid-template-columns:1fr}.cepm-map{height:420px}.cepm-list{max-height:none;overflow:visible}}
+@media (prefers-reduced-motion:reduce){.cepm-chip{transition:none}}
+
+/* === Consell de CEP (cepc) === */
+.cepc .cepc-roles{list-style:none!important;margin:0!important;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cepc .cepc-roles li{margin:0;list-style:none;background:#fff;border:1px solid #DCE5F0;border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.cepc .cepc-roles li.is-lead{background:#003570;border-color:#003570}
+.cepc .cepc-roles li.is-lead b,.cepc .cepc-roles li.is-lead span{color:#fff}
+.cepc .cepc-roles li.is-wide{grid-column:1/-1;background:#FFF8D9;border-color:#F2E2A0}
+.cepc .cepc-roles b{color:#003570;font-size:1rem;line-height:1.3}
+.cepc .cepc-roles span{color:#33415c;font-size:.93rem;line-height:1.5}
+.cepc .cepc-steps{list-style:none!important;margin:0!important;padding:0!important;counter-reset:cs;display:grid;gap:12px}
+.cepc .cepc-steps li{counter-increment:cs;position:relative;margin:0;list-style:none;padding:4px 0 4px 54px;min-height:40px}
+.cepc .cepc-steps li::before{content:counter(cs);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:#FECD00;color:#003570;font-weight:700;display:flex;align-items:center;justify-content:center}
+.cepc .cepc-steps b{display:block;color:#003570;font-size:1rem}
+.cepc .cepc-steps span{display:block;color:#33415c;font-size:.93rem;line-height:1.5}
+.cepc .cepc-cta{margin:28px 0 14px}
+.cepc .cepe-contact a,.cepc .cepe-contact a:visited{color:#FECD00!important;font-weight:600;text-decoration:underline}
+@media (max-width:640px){.cepc .cepc-roles{grid-template-columns:1fr}}
+.cepc .cepg-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}@media (max-width:640px){.cepc .cepg-cards{grid-template-columns:1fr!important}}
+
+/* Portada: amplades de columnes */
+@media only screen and (min-width:64.063em){#sidebar-frontpage{width:18%!important;right:62%!important}#contingut_central_frontpage{width:62%!important;left:18%!important}#sidebar-frontpage-2{width:20%!important}#sidebar-frontpage-2 .widget_media_image img{max-width:210px!important}}
+
+/* === Widget equips directius (cep-dir) === */
+.cep-dir{position:relative;overflow:hidden;border-radius:16px;padding:18px 16px 16px;margin:0 0 18px;color:#fff;background:radial-gradient(120% 90% at 100% 0%,#0A5BB5 0%,#004B99 38%,#003570 100%);box-shadow:0 10px 24px rgba(0,53,112,.22);container-type:inline-size}
+.cep-dir::before{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;border:14px solid rgba(254,205,0,.9);opacity:.9}
+.cep-dir-hd{position:relative;display:flex;gap:10px;align-items:flex-start;margin:0 0 12px;padding-right:34px}
+.cep-dir-ic{flex:none;width:34px;height:34px;border-radius:10px;background:#FECD00;display:grid;place-items:center}
+.cep-dir-ic::after{content:"";width:20px;height:20px;background:#003570;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 8a3 3 0 0 1 0 6'/%3E%3Cpath d='M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5'/%3E%3Cpath d='M12 8h0l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 8a3 3 0 0 1 0 6'/%3E%3Cpath d='M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5'/%3E%3Cpath d='M12 8h0l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8'/%3E%3C/svg%3E") center/contain no-repeat}
+.cep-dir .cep-dir-k{margin:0 0 2px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FECD00}
+.cep-dir .cep-dir-t{margin:0!important;font-size:1.08rem!important;line-height:1.2!important;color:#fff!important;font-weight:800}
+.cep-dir-l{list-style:none!important;margin:0 0 12px!important;padding:0!important;display:grid;gap:8px;position:relative}
+.cep-dir-l li{margin:0;list-style:none}
+.cep-dir-i{opacity:0;transform:translateY(8px);animation:cepDirIn .5s cubic-bezier(.16,1,.3,1) forwards;animation-delay:calc(var(--k) * 90ms + 120ms)}
+.cep-dir-i a{display:block;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);text-decoration:none!important;color:#fff!important;transition:background-color .2s ease,transform .2s ease,border-color .2s ease}
+.cep-dir-i a:hover,.cep-dir-i a:focus-visible{background:rgba(255,255,255,.18);border-color:#FECD00;transform:translateY(-2px)}
+.cep-dir-i a:focus-visible{outline:2px solid #FECD00;outline-offset:2px}
+.cep-dir-new{display:inline-block;margin:0 6px 4px 0;padding:2px 8px;border-radius:999px;background:#FECD00;color:#003570;font-size:.68rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 0 0 0 rgba(254,205,0,.7);animation:cepDirPulse 1.6s ease-out .8s 2}
+.cep-dir-d{display:inline-block;font-size:.74rem;font-weight:600;color:#C9D8EE;margin:0 0 4px}
+.cep-dir-n{display:block;font-size:.9rem;font-weight:700;line-height:1.3}
+.cep-dir-e{font-size:.86rem;color:#DCE6F4;line-height:1.45}
+.cep-dir-sk{height:54px;border-radius:12px;background:linear-gradient(90deg,rgba(255,255,255,.08) 25%,rgba(255,255,255,.18) 50%,rgba(255,255,255,.08) 75%);background-size:200% 100%;animation:cepDirSk 1.2s linear infinite}
+.cep-dir-all{position:relative;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:#FECD00;color:#003570!important;font-weight:800;font-size:.86rem;text-decoration:none!important;transition:transform .2s ease}
+.cep-dir-all::after{content:"\2192"}
+.cep-dir-all:hover{transform:translateX(2px)}
+.cep-dir-all:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@keyframes cepDirIn{to{opacity:1;transform:none}}
+@keyframes cepDirPulse{0%{box-shadow:0 0 0 0 rgba(254,205,0,.7)}100%{box-shadow:0 0 0 10px rgba(254,205,0,0)}}
+@keyframes cepDirSk{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.cep-dir-i{animation:none;opacity:1;transform:none}.cep-dir-new,.cep-dir-sk{animation:none}.cep-dir-i a,.cep-dir-all{transition:none}}
+.cep-dir-hd{flex-direction:column;gap:8px;padding-right:0}.cep-dir .cep-dir-t{font-size:clamp(.95rem,7cqi,1.15rem)!important;hyphens:manual;overflow-wrap:normal}.cep-dir-n{font-size:.86rem}.cep-dir-i a{padding:9px 10px}.cep-dir-all{white-space:nowrap;padding:7px 12px;font-size:.82rem}.cep-dir::before{width:96px;height:96px;right:-38px;top:-38px;border-width:12px}
+
+/* === Banc d'imatges i logos (cepl) === */
+.cepg .cepl-lead{font-size:.98rem;line-height:1.6;color:#33415c;max-width:70ch;margin:0 0 16px}
+.cepg .cepl-logos{list-style:none!important;margin:0 0 10px!important;padding:0!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cepg .cepl-logos li{margin:0;list-style:none;background:#fff;border:1px solid #DCE5F0;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+.cepg .cepl-logos img{width:100%!important;height:90px!important;object-fit:contain;margin:0!important;border:0!important}
+.cepg .cepl-logos a{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:#003570;color:#fff!important;font-size:.82rem;font-weight:700;text-decoration:none!important}
+.cepg .cepl-logos a::before{content:"\2193"}
+.cepg .cepl-logos a:hover,.cepg .cepl-logos a:focus-visible{background:#004B99}
+.cepg .cepl-logos a:focus-visible{outline:2px solid #FECD00;outline-offset:2px}
+.cepg .cepl-note{font-size:.88rem;color:#5B6B82;margin:0 0 22px}
+.cepg .cepl-h{color:#003570;font-size:1.1rem;margin:0 0 12px}
+@media (max-width:640px){.cepg .cepl-logos{grid-template-columns:1fr}}
+
+/* === Intro de portada amb vídeo (cepi) === */
+html.cepi-lock,html.cepi-lock body{overflow:hidden}
+.cepi{position:fixed;inset:0;z-index:100001;display:grid;place-items:center;padding:24px;color:#fff;opacity:0;transition:opacity .45s ease}
+.cepi[hidden]{display:none}
+.cepi.is-in{opacity:1}
+.cepi.is-out{opacity:0}
+.cepi-bg{position:absolute;inset:0;background:linear-gradient(115deg,rgba(0,35,80,.94) 0%,rgba(0,53,112,.82) 45%,rgba(0,75,153,.55) 100%),url("https://cepformentera.caib.es/wp-content/uploads/sites/91/2026/10/carrusel-02-far-de-la-mola.jpg") center/cover no-repeat;transform:scale(1.06);transition:transform 8s ease-out}
+.cepi.is-in .cepi-bg{transform:scale(1)}
+.cepi.is-playing .cepi-bg{background:#00172F}
+.cepi-in{position:relative;width:min(1100px,100%)}
+.cepi-cover{max-width:640px}
+.cepi .cepi-k{display:inline-block;margin:0 0 14px;padding:5px 12px;border-radius:999px;background:#FECD00;color:#003570;font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.cepi .cepi-t{margin:0 0 14px!important;font-size:clamp(2.2rem,6vw,4.4rem)!important;line-height:1.02!important;font-weight:800;color:#fff!important;letter-spacing:-.01em}
+.cepi .cepi-t span{color:#FECD00}
+.cepi .cepi-s{margin:0 0 26px;font-size:1.1rem;line-height:1.5;color:#DCE6F4;max-width:44ch}
+.cepi-act{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.cepi-play{display:inline-flex;align-items:center;gap:12px;padding:14px 24px 14px 16px;border:0;border-radius:999px;background:#FECD00;color:#003570;font:inherit;font-size:1.05rem;font-weight:800;cursor:pointer;box-shadow:0 0 0 0 rgba(254,205,0,.55);animation:cepiPulse 2.2s ease-out 1s 3;transition:transform .2s ease}
+.cepi-play:hover{transform:translateY(-2px)}
+.cepi-pi{width:34px;height:34px;border-radius:50%;background:#003570;position:relative}
+.cepi-pi::after{content:"";position:absolute;left:13px;top:10px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #FECD00}
+.cepi-later{padding:12px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:inherit;font-size:.95rem;font-weight:600;cursor:pointer}
+.cepi-later:hover{background:rgba(255,255,255,.1)}
+.cepi-skip{position:absolute;top:18px;right:18px;z-index:2;padding:9px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.4);background:rgba(0,23,47,.55);color:#fff;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+.cepi-skip:hover{background:#FECD00;color:#003570;border-color:#FECD00}
+.cepi button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cepi-stage{position:relative;width:100%;aspect-ratio:16/9;max-height:calc(100vh - 120px);border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45);background:#000}
+.cepi-stage[hidden]{display:none}
+.cepi-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@keyframes cepiPulse{0%{box-shadow:0 0 0 0 rgba(254,205,0,.55)}100%{box-shadow:0 0 0 18px rgba(254,205,0,0)}}
+@media (max-width:640px){.cepi{padding:16px;place-items:end start}.cepi-cover{padding-bottom:40px}.cepi .cepi-s{font-size:1rem}}
+@media (prefers-reduced-motion:reduce){.cepi,.cepi-bg,.cepi-play{transition:none;animation:none}.cepi-bg{transform:none}}
+
+/* Portada: sense llistat d'entrades */
+.home #contingut_central_frontpage > .row,.home #contingut_central_frontpage > .pagination{display:none!important}
+.cepi .cepi-s{font-size:1.15rem!important;line-height:1.5!important}.cepi-play,.cepi-later,.cepi-skip{white-space:nowrap}
+
+/* === Projecte Educatiu (cepp2) === */
+.cepp2 .cepp2-cta{margin:16px 0 0}
+.cepp2 .cepp2-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#FECD00;color:#003570!important;font-weight:800;text-decoration:none!important}
+.cepp2 .cepp2-btn::before{content:"\2193"}
+.cepp2 .cepp2-btn:hover{background:#fff}
+.cepp2 .cepp2-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.cepp2-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.cepp2-toc a{padding:6px 12px;border-radius:999px;border:1px solid #D6E2F0;background:#fff;color:#003570!important;font-size:.85rem;font-weight:600;text-decoration:none!important}
+.cepp2-toc a:hover,.cepp2-toc a:focus-visible{border-color:#004B99;background:#EEF3F9}
+.cepp2 .cepp2-txt p{font-size:.98rem;line-height:1.65;color:#1f2a44;max-width:72ch;margin:0 0 12px}
+.cepp2 .cepp2-quote{margin:16px 0 0;padding:14px 18px;border-left:4px solid #FECD00;background:#FFF8D9;border-radius:0 12px 12px 0;color:#003570;font-size:1rem;line-height:1.55;max-width:72ch}
+.cepp2 .cepp2-list{margin:0 0 14px!important;padding:0 0 0 22px!important;display:grid;gap:8px;max-width:76ch}
+.cepp2 .cepp2-list li{font-size:.96rem;line-height:1.55;color:#1f2a44;padding-left:4px}
+.cepp2 .cepp2-list li::marker{color:#004B99;font-weight:700}
+.cepp2 .cepp2-dots{list-style:none!important;padding:0!important}
+.cepp2 .cepp2-dots li{position:relative;padding-left:18px;list-style:none}
+.cepp2 .cepp2-dots li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:#FECD00}
+.cepp2 .cepp2-chips{list-style:none!important;margin:0 0 22px!important;padding:0!important;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cepp2 .cepp2-chips li{margin:0;list-style:none;padding:12px 14px;border-radius:12px;background:#EEF3F9;color:#003570;font-size:.92rem;font-weight:600;line-height:1.4}
+.cepp2 .cepp2-h3{color:#003570;font-size:1.05rem;margin:0 0 10px}
+.cepp2 .cepp2-note{font-size:.9rem;color:#5B6B82;margin:10px 0 0;max-width:72ch}
+.cepp2 .cepg-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media (max-width:640px){.cepp2 .cepp2-chips,.cepp2 .cepg-cards{grid-template-columns:1fr!important}}
+.cepp2 .cepc-cta{margin:28px 0 14px}.cepp2 .cepe-contact a,.cepp2 .cepe-contact a:visited{color:#FECD00!important;font-weight:600;text-decoration:underline}
+
+/* Intro: logo */
+.cepi .cepi-logo{display:inline-block;margin:0 0 20px;padding:10px 16px;background:#fff;border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.25)}.cepi .cepi-logo img{display:block;height:52px!important;width:auto!important;margin:0!important;border:0!important}
+/* Coordinació amb els centres (cepk) */
+.cepk .cepk-hub{list-style:none!important;margin:0 0 30px!important;padding:0!important;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cepk .cepk-hub li{margin:0;list-style:none}.cepk .cepk-hub a{display:flex;flex-direction:column;gap:6px;height:100%;padding:16px 18px;border-radius:14px;background:#003570;color:#fff!important;text-decoration:none!important;border-bottom:4px solid #FECD00;transition:transform .2s ease,background-color .2s ease}.cepk .cepk-hub a:hover,.cepk .cepk-hub a:focus-visible{background:#004B99;transform:translateY(-2px)}.cepk .cepk-hub a:focus-visible{outline:2px solid #FECD00;outline-offset:2px}.cepk .cepk-hub b{font-size:1.02rem;color:#fff}.cepk .cepk-hub span{font-size:.88rem;color:#DCE6F4;line-height:1.45}
+.cepk .cepk-docs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 0}.cepk .cepk-docs span{font-size:.76rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#5B6B82;margin-right:4px}.cepk .cepk-docs a{padding:6px 12px;border-radius:999px;border:1px solid #D6E2F0;background:#fff;color:#003570!important;font-size:.85rem;font-weight:600;text-decoration:none!important}.cepk .cepk-docs a:hover{border-color:#004B99;background:#EEF3F9}.cepk .cepk-tr{margin:16px 0 0}.cepk .cepp2-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#FECD00;color:#003570!important;font-weight:800;text-decoration:none!important}.cepk .cepp2-btn::after{content:"\2192"}.cepk .cepc-steps{list-style:none!important;margin:0!important;padding:0!important;counter-reset:cs;display:grid;gap:12px}.cepk .cepc-steps li{counter-increment:cs;position:relative;margin:0;list-style:none;padding:4px 0 4px 54px;min-height:40px}.cepk .cepc-steps li::before{content:counter(cs);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:#FECD00;color:#003570;font-weight:700;display:flex;align-items:center;justify-content:center}.cepk .cepc-steps b{display:block;color:#003570}.cepk .cepc-steps span{display:block;color:#33415c;font-size:.93rem;line-height:1.5}.cepk .cepc-cta{margin:28px 0 14px}.cepk .cepe-contact a{color:#FECD00!important;font-weight:600;text-decoration:underline}
+@media (max-width:760px){.cepk .cepk-hub{grid-template-columns:1fr}}
+
+/* === Peu: fitxa del centre compacta === */
+.row:has(> #logo_centre_widget-7){display:flex;align-items:center;flex-wrap:wrap}
+#logo_centre_widget-7 .targeta_id_centre{display:flex;align-items:center;justify-content:flex-end;gap:18px;margin:0!important}
+#logo_centre_widget-7 .targeta_id_centre > .columns{width:auto!important;float:none!important;padding:0!important}
+#logo_centre_widget-7 #logo_entity{display:block;width:150px!important;max-width:none!important;height:auto!important;margin:0!important}
+#logo_centre_widget-7 .vcard{text-align:left!important;padding-left:18px;border-left:2px solid rgba(255,255,255,.55);color:#fff;font-size:.88rem;line-height:1.5}
+#logo_centre_widget-7 #tar-nomCentre{display:block;font-size:1rem;font-weight:700;margin:0 0 2px}
+#logo_centre_widget-7 .adr br{display:none}
+#logo_centre_widget-7 .street-address::after{content:","}
+#logo_centre_widget-7 .region,#logo_centre_widget-7 .country-name{display:none!important}
+#logo_centre_widget-7 .tel{display:inline;font-weight:400!important;margin:0!important}
+#logo_centre_widget-7 .tel span{font-weight:400}
+#logo_centre_widget-7 .locality::after{content:"\A";white-space:pre}
+#logo_centre_widget-7 .tel::before{content:"Tel. "}
+#logo_centre_widget-7 .adr,#logo_centre_widget-7 .adr span,#logo_centre_widget-7 .adr a,#logo_centre_widget-7 .tel,#logo_centre_widget-7 .tel::before{font-size:13px!important;line-height:1.6}
+#logo_centre_widget-7 .tel::after{content:" · "}
+#logo_centre_widget-7 .pipe{margin:0 4px}
+#logo_centre_widget-7 a{color:#fff!important}
+@media only screen and (max-width:40em){#logo_centre_widget-7 .targeta_id_centre{justify-content:flex-start}#logo_centre_widget-7 .vcard{border-left:0;padding-left:0}}
+
+/* === Menú desplegat amb el botó «menú»: panell net en graella === */
+#menu-panel:not([style*="border-bottom"]){width:100%;background:#fff;border-bottom:2px solid #B79D1E;box-shadow:0 14px 30px rgba(0,53,112,.08)}
+#menu-panel:not([style*="border-bottom"]) ul.menu-principal{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:22px 32px;margin:0 auto!important;padding:26px 32px 30px!important;max-width:1300px}
+#menu-panel:not([style*="border-bottom"]) ul.menu-principal > li{float:none!important;width:auto!important;border:0!important;padding:0!important;margin:0!important;list-style:none}
+#menu-panel:not([style*="border-bottom"]) ul.menu-principal > li > a{display:block;padding:0 0 8px!important;margin:0 0 8px;border-bottom:2px solid #FECD00;color:#003570!important;font-weight:700;font-size:17px;text-transform:none!important}
+#menu-panel:not([style*="border-bottom"]) ul.menu-principal > li > a:hover{color:#004B99!important}
+#menu-panel:not([style*="border-bottom"]) .sub-menu{position:static!important;display:block!important;border:0!important;padding:0!important;margin:0!important;background:none!important;box-shadow:none!important;list-style:none}
+#menu-panel:not([style*="border-bottom"]) .sub-menu li{float:none!important;border:0!important;padding:3px 0!important;margin:0!important;list-style:none}
+#menu-panel:not([style*="border-bottom"]) .sub-menu li::before{display:none!important}
+#menu-panel:not([style*="border-bottom"]) .sub-menu a{color:#33415C!important;font-weight:500;font-size:15.5px;text-transform:none!important;padding:0!important}
+#menu-panel:not([style*="border-bottom"]) .sub-menu a:hover{color:#004B99!important;text-decoration:underline}
+
+/* === Widgets laterals: el groc només per a la crida a l'acció === */
+.cep-dir::before{border-color:rgba(255,255,255,.16)!important}
+.cep-dir .cep-dir-k{color:#B9CDEA!important}
+.cep-dir-new{background:transparent!important;color:#fff!important;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.7)}
+.cep-dir-i a:hover,.cep-dir-i a:focus-visible{border-color:rgba(255,255,255,.6)!important}
+.cep-nou{position:relative}
+.cep-nou-k{position:absolute!important;top:16px;left:16px;z-index:2;background:rgba(0,35,80,.55)!important;color:#fff!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.45);backdrop-filter:blur(4px)}
+
+/* === Itineraris (pagina a amplada completa): lateral en horitzontal sota el contingut === */
+.page-id-3040 #sidebar{width:100%!important;left:0!important;right:auto!important;float:none!important;clear:both;display:grid!important;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;align-items:start;padding:2rem 0 1rem!important;border-top:1px solid #D6E0EC;margin-top:1rem}
+.page-id-3040 #sidebar > *{margin:0!important;width:auto!important}
+.page-id-3040 #sidebar{grid-template-columns:repeat(3,minmax(0,1fr))!important;padding:2rem 2rem 1.5rem!important}
+.page-id-3040 #sidebar .cepq-c{display:none!important}
+.page-id-3040 #custom_html-15{display:none!important}
+.page-id-3040 #custom_html-20,.page-id-3040 #custom_html-20 > .textwidget,.page-id-3040 #custom_html-23,.page-id-3040 #custom_html-23 > .textwidget{display:contents!important}
+.page-id-3040 #sidebar .cep-nou,.page-id-3040 #sidebar .cepq,.page-id-3040 #sidebar .cepq-c,.page-id-3040 #sidebar .cep-dir{margin:0!important}
+@media (max-width:1100px){.page-id-3040 #sidebar{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media (max-width:640px){.page-id-3040 #sidebar{grid-template-columns:1fr!important}}
+/* NADAL 2026 inici (treure fins aqui despres de Reis) */
+body{position:relative}
+body::before{content:"";position:absolute;top:0;left:0;right:0;height:40px;z-index:99990;pointer-events:none;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22200%22%20height%3D%2240%22%20viewBox%3D%220%200%20200%2040%22%3E%3Cpath%20d%3D%22M0%203Q100%2036%20200%203%22%20fill%3D%22none%22%20stroke%3D%22%23082A5E%22%20stroke-width%3D%222%22%2F%3E%3Cg%20stroke%3D%22%23082A5E%22%20stroke-width%3D%221%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2222%22%20rx%3D%224.6%22%20ry%3D%226.6%22%20fill%3D%22%23E6CB4A%22%2F%3E%3Cellipse%20cx%3D%22100%22%20cy%3D%2226%22%20rx%3D%224.6%22%20ry%3D%226.6%22%20fill%3D%22%23fff%22%2F%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2222%22%20rx%3D%224.6%22%20ry%3D%226.6%22%20fill%3D%22%238FB8EC%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 0 0/200px 40px repeat-x}
+html::before,body::after{content:"";position:fixed;inset:0;z-index:99989;pointer-events:none}
+body::after{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22380%22%20height%3D%22380%22%20viewBox%3D%220%200%20380%20380%22%3E%3Cpath%20d%3D%22M14.0%20176.3L14.0%20166.3M9.7%20173.8L18.4%20168.8M9.7%20168.8L18.4%20173.8%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M14.0%20176.3L14.0%20166.3M9.7%20173.8L18.4%20168.8M9.7%20168.8L18.4%20173.8%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M29.9%20322.9L29.9%20310.9M24.7%20319.9L35.1%20313.9M24.7%20313.9L35.1%20319.9%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.8%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M29.9%20322.9L29.9%20310.9M24.7%20319.9L35.1%20313.9M24.7%20313.9L35.1%20319.9%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M196.2%20184.6L196.2%20172.6M191.0%20181.6L201.4%20175.6M191.0%20175.6L201.4%20181.6%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.8%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M196.2%20184.6L196.2%20172.6M191.0%20181.6L201.4%20175.6M191.0%20175.6L201.4%20181.6%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M113.1%2097.9L113.1%2083.9M107.1%2094.4L119.2%2087.4M107.1%2087.4L119.2%2094.4%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224.2%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M113.1%2097.9L113.1%2083.9M107.1%2094.4L119.2%2087.4M107.1%2087.4L119.2%2094.4%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E");background-size:380px 380px;opacity:.85;animation:cepnev1 26s linear infinite}
+html::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22523%22%20height%3D%22523%22%20viewBox%3D%220%200%20523%20523%22%3E%3Cpath%20d%3D%22M83.6%20208.2L83.6%20196.2M78.4%20205.2L88.8%20199.2M78.4%20199.2L88.8%20205.2%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.8%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M83.6%20208.2L83.6%20196.2M78.4%20205.2L88.8%20199.2M78.4%20199.2L88.8%20205.2%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M423.2%20207.4L423.2%20199.4M419.8%20205.4L426.7%20201.4M419.8%20201.4L426.7%20205.4%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.0%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M423.2%20207.4L423.2%20199.4M419.8%20205.4L426.7%20201.4M419.8%20201.4L426.7%20205.4%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.3%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M121.7%20384.0L121.7%20372.0M116.5%20381.0L126.9%20375.0M116.5%20375.0L126.9%20381.0%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.8%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M121.7%20384.0L121.7%20372.0M116.5%20381.0L126.9%20375.0M116.5%20375.0L126.9%20381.0%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M288.5%20256.0L288.5%20246.0M284.1%20253.5L292.8%20248.5M284.1%20248.5L292.8%20253.5%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M288.5%20256.0L288.5%20246.0M284.1%20253.5L292.8%20248.5M284.1%20248.5L292.8%20253.5%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M166.4%20412.1L166.4%20404.1M162.9%20410.1L169.8%20406.1M162.9%20406.1L169.8%20410.1%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.0%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M166.4%20412.1L166.4%20404.1M162.9%20410.1L169.8%20406.1M162.9%20406.1L169.8%20410.1%22%20stroke%3D%22%237FA6DC%22%20stroke-width%3D%221.3%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E");background-size:523px 523px;opacity:.85;animation:cepnev2 38s linear infinite}
+@keyframes cepnev1{to{background-position:380px 760px}}
+@keyframes cepnev2{to{background-position:-523px 1046px}}
+@media (prefers-reduced-motion:reduce){body::after,html::before{animation:none}}
+footer,.site-footer{border-top:4px dotted #FECD00}
+/* NADAL 2026 fi */
+

@@ -1,0 +1,1617 @@
+
+
+<!DOCTYPE html>
+<!--[if lt IE 7]><html lang="ca" class="no-js lt-ie9 lt-ie8 lt-ie7"><![endif]-->
+<!--[if ( IE 7 )&!( IEMobile )]><html lang="ca" class="no-js lt-ie9 lt-ie8"><![endif]-->
+<!--[if ( IE 8 )&!( IEMobile )]><html lang="ca" class="no-js lt-ie9"><![endif]-->
+<!--[if gt IE 8]><!--> <html lang="ca" class="no-js"><!--<![endif]-->
+
+<head>
+
+    <!-- Add common styles to all themes -->
+    <style>
+
+    /* ESTILS WIDGET CALENDAR */
+    .widget .simcal-events-dots b{
+        color: #087eb6 !important;
+    }
+
+    .widget .simcal-today > div > span.simcal-day-label.simcal-day-number{
+        border: 2px solid #087eb6 !important;
+    }
+    /* FI ESTILS WIDGET CALENDAR */
+</style>
+    <style>
+    .box-title{
+        background-color:#0eb1ff    }
+    .box-description{
+        background-color:#087eb6    }
+    #icon-11, #icon-23{
+        background-color:#087eb6    }
+    #icon-21, #icon-13{
+        background-color:#0eb1ff    }
+    button#icon-22 {
+        color:#087eb6 !important;
+    }
+    /** 2015.11.13 @nacho: Display correct color for arrows on SideMenuWalker Menu**/
+    h1, h2, h3, h4, h5, h6, a, .dropDown.dashicons {
+        color: #087eb6  !important;
+	
+    }
+    #menu-panel {
+            border-bottom: 2px solid #087eb6    }
+
+    .entry-comments,
+    .entry-categories>a,
+    .entry-tags >a {
+        color: #087eb6  !important;
+    }
+    .entry-comments:before,
+    .entry-categories:before,
+    .entry-tags:before{
+            color: #087eb6     }
+    .menu-link, .sub-menu-link {
+            color: #087eb6 !important;
+    }
+    .gce-today span.gce-day-number{
+        border: 3px solid #087eb6!important;
+    }
+    .gce-widget-grid .gce-calendar th abbr,
+    .simcal-week-day {
+        color: #087eb6    }
+    .button {
+        color: #0eb1ff !important;
+    }
+    .button:hover {
+        background-color:#0eb1ff !important;
+        color:white !important;
+    }
+
+    #footer {
+        background-color: #087eb6    }
+   
+    @media screen and (max-width: 48.063em) {
+        #icon-email{
+            background-color:#087eb6;
+            opacity: 1;
+        }
+        #icon-maps{
+           background-color:#087eb6;
+            opacity: 0.8;
+        }
+        #icon-phone{
+           background-color:#087eb6;
+            opacity: 0.5;
+        }
+        #icon-11{
+            background-color:#087eb6;
+            opacity: 0.8;
+        }
+        #icon-12{
+           background-color:#087eb6 !important;
+            opacity: 0.5;
+        }
+        #icon-13{
+           background-color:#087eb6;
+            opacity: 1;
+        }
+        #icon-21{
+            background-color:#087eb6 !important;
+            opacity: 0.5;
+        }
+        #icon-22{
+           background-color:#087eb6 !important;
+           opacity: 1;
+        }
+        button#icon-22{
+            color:white !important;
+        }
+        #icon-23{
+           background-color:#087eb6;
+            opacity: 0.8;
+        }
+    }
+
+        
+</style>
+
+    <link href='https://fonts.googleapis.com/css?family=Oswald:400,300' rel='stylesheet' type='text/css'>
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet">
+
+    <style>
+#wpadminbar #wp-admin-bar-wccp_free_top_button .ab-icon:before {
+	content: "\f160";
+	color: #02CA02;
+	top: 3px;
+}
+#wpadminbar #wp-admin-bar-wccp_free_top_button .ab-icon {
+	transform: rotate(45deg);
+}
+</style>
+<meta name='robots' content='max-image-preview:large' />
+    <meta charset="UTF-8"/>
+    <title>Aprenentatge servei a l&#8217;illa de Formentera | Centre de Professorat de Formentera</title>
+
+    <!-- google chrome frame for ie -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+
+    <!-- mobile meta -->
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <link rel="shortcut icon" href="../../wp-content/uploads/sites/91/2024/10/favicon-1.png">
+    <link rel="pingback" href="https://cepformentera.caib.es/xmlrpc.php">
+
+    <link rel='dns-prefetch' href='//static.addtoany.com' />
+<link rel='dns-prefetch' href='//cdn.datatables.net' />
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel="alternate" type="application/rss+xml" title="Centre de Professorat de Formentera &raquo; canal d&#039;informació" href="https://cepformentera.caib.es/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Centre de Professorat de Formentera &raquo; Canal dels comentaris" href="https://cepformentera.caib.es/comments/feed/" />
+		<script type="text/javascript">
+			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/13.1.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/13.1.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/cepformentera.caib.es\/wp-includes\/js\/wp-emoji-release.min.js"}};
+			!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.getContext&&i.getContext("2d");function s(e,t){var a=String.fromCharCode;p.clearRect(0,0,i.width,i.height),p.fillText(a.apply(this,e),0,0);e=i.toDataURL();return p.clearRect(0,0,i.width,i.height),p.fillText(a.apply(this,t),0,0),e===i.toDataURL()}function c(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(o=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},r=0;r<o.length;r++)t.supports[o[r]]=function(e){if(!p||!p.fillText)return!1;switch(p.textBaseline="top",p.font="600 32px Arial",e){case"flag":return s([127987,65039,8205,9895,65039],[127987,65039,8203,9895,65039])?!1:!s([55356,56826,55356,56819],[55356,56826,8203,55356,56819])&&!s([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]);case"emoji":return!s([10084,65039,8205,55357,56613],[10084,65039,8203,55357,56613])}return!1}(o[r]),t.supports.everything=t.supports.everything&&t.supports[o[r]],"flag"!==o[r]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[o[r]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(n=t.source||{}).concatemoji?c(n.concatemoji):n.wpemoji&&n.twemoji&&(c(n.twemoji),c(n.wpemoji)))}(window,document,window._wpemojiSettings);
+		</script>
+		<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 .07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='common-functions-css'  href='../../wp-content/mu-plugins/common/styles/common-functions.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cnss_font_awesome_css-css'  href='../../wp-content/plugins/easy-social-icons/css/font-awesome/css/all.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cnss_font_awesome_v4_shims-css'  href='../../wp-content/plugins/easy-social-icons/css/font-awesome/css/v4-shims.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cnss_css-css'  href='../../wp-content/plugins/easy-social-icons/css/cnss.css' type='text/css' media='all' />
+<link rel='stylesheet' id='dashicons-css'  href='../../wp-includes/css/dashicons.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='admin-bar-css'  href='../../wp-includes/css/admin-bar.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='normalize-css'  href='../../wp-content/themes/reactor/library/css/normalize.css' type='text/css' media='all' />
+<link rel='stylesheet' id='foundation-css'  href='../../wp-content/themes/reactor/library/css/foundation.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='reactor-css'  href='../../wp-content/themes/reactor/library/css/reactor.css' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-block-library-css'  href='../../wp-includes/css/dist/block-library/style.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='bp-login-form-block-css'  href='../../wp-content/plugins/buddypress/bp-core/css/blocks/login-form.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='bp-member-block-css'  href='../../wp-content/plugins/buddypress/bp-members/css/blocks/member.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='bp-members-block-css'  href='../../wp-content/plugins/buddypress/bp-members/css/blocks/members.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='bp-dynamic-members-block-css'  href='../../wp-content/plugins/buddypress/bp-members/css/blocks/dynamic-members.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='gutenberg-pdfjs-css'  href='https://cepformentera.caib.es/wp-content/plugins/pdfjs-viewer-shortcode/inc/../blocks/dist/style.css' type='text/css' media='all' />
+<link rel='stylesheet' id='cookie-notice-front-css'  href='../../wp-content/plugins/cookie-notice/css/front.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='email-subscribers-css'  href='../../wp-content/plugins/email-subscribers/lite/public/css/email-subscribers-public.css' type='text/css' media='all' />
+<link rel='stylesheet' id='style-grup_classe-css'  href='../../wp-content/plugins/grup-classe/css/grup_classe.css' type='text/css' media='all' />
+<link rel='stylesheet' id='wsl-widget-css'  href='../../wp-content/plugins/wordpress-social-login/assets/css/style.css' type='text/css' media='all' />
+<link rel='stylesheet' id='bp-admin-bar-css'  href='../../wp-content/plugins/buddypress/bp-core/css/admin-bar.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='bp-legacy-css-css'  href='../../wp-content/plugins/buddypress/bp-templates/bp-legacy/css/buddypress.min.css' type='text/css' media='screen' />
+<link rel='stylesheet' id='widgetopts-styles-css'  href='../../wp-content/plugins/widget-options/assets/css/widget-options.css' type='text/css' media='all' />
+<link rel='stylesheet' id='parent-style-css'  href='../../wp-content/themes/reactor/style.css' type='text/css' media='all' />
+<link rel='stylesheet' id='child-style-css'  href='../../wp-content/themes/reactor-primaria-1/style.css' type='text/css' media='all' />
+<link rel='stylesheet' id='simcal-qtip-css'  href='../../wp-content/plugins/google-calendar-events/assets/generated/vendor/jquery.qtip.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='simcal-default-calendar-grid-css'  href='../../wp-content/plugins/google-calendar-events/assets/generated/default-calendar-grid.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='simcal-default-calendar-list-css'  href='../../wp-content/plugins/google-calendar-events/assets/generated/default-calendar-list.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='addtoany-css'  href='../../wp-content/plugins/add-to-any/addtoany.min.css' type='text/css' media='all' />
+<link rel='stylesheet' id='authorizer-public-css-css'  href='../../wp-content/plugins/authorizer/css/authorizer-public.css' type='text/css' media='all' />
+<link rel='stylesheet' id='sccss_style-css'  href='../../css-adicional.css' type='text/css' media='all' />
+<!--[if lte IE 8]>
+<link rel='stylesheet' id='ie8-style-css'  href='https://cepformentera.caib.es/wp-content/themes/reactor/library/css/ie8.css' type='text/css' media='all' />
+<![endif]-->
+<script type='text/javascript' src='../../wp-includes/js/jquery/jquery.min.js' id='jquery-core-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/jquery/jquery-migrate.min.js' id='jquery-migrate-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/easy-social-icons/js/cnss.js' id='cnss_js-js'></script>
+<script type='text/javascript' id='addtoany-core-js-before'>
+window.a2a_config=window.a2a_config||{};a2a_config.callbacks=[];a2a_config.overlays=[];a2a_config.templates={};a2a_localize = {
+	Share: "Comparteix",
+	Save: "Desa",
+	Subscribe: "Subscriure's",
+	Email: "Correu electrònic",
+	Bookmark: "Preferit",
+	ShowAll: "Mostra tots",
+	ShowLess: "Mostra menys",
+	FindServices: "Cerca servei(s)",
+	FindAnyServiceToAddTo: "Troba instantàniament qualsevol servei per a afegir a",
+	PoweredBy: "Potenciat per",
+	ShareViaEmail: "Comparteix per correu electrònic",
+	SubscribeViaEmail: "Subscriu-me per correu electrònic",
+	BookmarkInYourBrowser: "Afegiu l'adreça d'interès al vostre navegador",
+	BookmarkInstructions: "Premeu Ctrl+D o \u2318+D per afegir als preferits aquesta pàgina",
+	AddToYourFavorites: "Afegiu als vostres favorits",
+	SendFromWebOrProgram: "Envia des de qualsevol adreça o programa de correu electrònic",
+	EmailProgram: "Programa de correu electrònic",
+	More: "Més&#8230;",
+	ThanksForSharing: "Gràcies per compartir!",
+	ThanksForFollowing: "Gràcies per seguir!"
+};
+</script>
+<script type='text/javascript' defer src='https://static.addtoany.com/menu/page.js' id='addtoany-core-js'></script>
+<script type='text/javascript' defer src='../../wp-content/plugins/add-to-any/addtoany.min.js' id='addtoany-jquery-js'></script>
+<script type='text/javascript' id='cookie-notice-front-js-before'>
+var cnArgs = {"ajaxUrl":"https:\/\/cepformentera.caib.es\/wp-admin\/admin-ajax.php","nonce":"942d711e75","hideEffect":"fade","position":"bottom","onScroll":false,"onScrollOffset":100,"onClick":false,"cookieName":"cookie_notice_accepted","cookieTime":2592000,"cookieTimeRejected":2592000,"globalCookie":false,"redirection":false,"cache":false,"revokeCookies":false,"revokeCookiesOpt":"automatic"};
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/cookie-notice/js/front.min.js' id='cookie-notice-front-js'></script>
+<script type='text/javascript' id='bp-confirm-js-extra'>
+/* <![CDATA[ */
+var BP_Confirm = {"are_you_sure":"Esteu segurs?"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/buddypress/bp-core/js/confirm.min.js' id='bp-confirm-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/buddypress/bp-core/js/widget-members.min.js' id='bp-widget-members-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/buddypress/bp-core/js/jquery-query.min.js' id='bp-jquery-query-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/buddypress/bp-core/js/vendor/jquery-cookie.min.js' id='bp-jquery-cookie-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/buddypress/bp-core/js/vendor/jquery-scroll-to.min.js' id='bp-jquery-scroll-to-js'></script>
+<script type='text/javascript' id='bp-legacy-js-js-extra'>
+/* <![CDATA[ */
+var BP_DTheme = {"accepted":"Acceptat","close":"Tanca","comments":"comentaris","leave_group_confirm":"Segur que voleu deixar aquest grup?","mark_as_fav":"Preferit","my_favs":"Els meus favorits","rejected":"Rebutjat","remove_fav":"Suprimeix els preferits","show_all":"Mostra-ho tot","show_all_comments":"Mostra tots els comentaris d'aquest fil","show_x_comments":"Mostra tots els comentaris (%d)","unsaved_changes":"El perfil t\u00e9 canvis sense desar. Si deixeu la p\u00e0gina, els canvis es perdran.","view":"Visualitza","store_filter_settings":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/buddypress/bp-templates/bp-legacy/js/buddypress.min.js' id='bp-legacy-js-js'></script>
+<script type='text/javascript' src='../../wp-content/themes/reactor/library/js/vendor/custom.modernizr.js' id='modernizr-js-js'></script>
+<script type='text/javascript' src='../../wp-content/themes/reactor/library/js/xtec.js' id='xtec-js-js'></script>
+<script type='text/javascript' id='auth_public_scripts-js-extra'>
+/* <![CDATA[ */
+var auth = {"wpLoginUrl":"https:\/\/cepformentera.caib.es\/wp-login.php?redirect_to=%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F","publicWarning":"","anonymousNotice":"<p>Notice: You are browsing this site anonymously, and only have access to a portion of its content.<\/p>\r\n","logIn":"Log In"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/authorizer/js/authorizer-public.js' id='auth_public_scripts-js'></script>
+<link rel="https://api.w.org/" href="https://cepformentera.caib.es/wp-json/" /><link rel="alternate" type="application/json" href="https://cepformentera.caib.es/wp-json/wp/v2/pages/3296" /><link rel="canonical" href="../../itineraris-aprenentatge/aprenentatge-servei/index.html" />
+<link rel='shortlink' href='../../index.html' />
+<link rel="alternate" type="application/json+oembed" href="https://cepformentera.caib.es/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcepformentera.caib.es%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://cepformentera.caib.es/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fcepformentera.caib.es%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F&#038;format=xml" />
+		<script type="text/javascript">
+			var StrCPVisits_page_data = {
+				'abort' : 'false',
+				'title' : 'Aprenentatge servei a l'illa de Formentera',
+			};
+		</script>
+		<script type="text/javascript">
+           var ajaxurl = "https://cepformentera.caib.es/wp-admin/admin-ajax.php";
+         </script><script id="wpcp_disable_selection" type="text/javascript">
+var image_save_msg='You are not allowed to save images!';
+	var no_menu_msg='Context Menu disabled!';
+	var smessage = "Content is protected !!";
+
+function disableEnterKey(e)
+{
+	var elemtype = e.target.tagName;
+	
+	elemtype = elemtype.toUpperCase();
+	
+	if (elemtype == "TEXT" || elemtype == "TEXTAREA" || elemtype == "INPUT" || elemtype == "PASSWORD" || elemtype == "SELECT" || elemtype == "OPTION" || elemtype == "EMBED")
+	{
+		elemtype = 'TEXT';
+	}
+	
+	if (e.ctrlKey){
+     var key;
+     if(window.event)
+          key = window.event.keyCode;     //IE
+     else
+          key = e.which;     //firefox (97)
+    //if (key != 17) alert(key);
+     if (elemtype!= 'TEXT' && (key == 97 || key == 65 || key == 67 || key == 99 || key == 88 || key == 120 || key == 26 || key == 85  || key == 86 || key == 83 || key == 43 || key == 73))
+     {
+		if(wccp_free_iscontenteditable(e)) return true;
+		show_wpcp_message('You are not allowed to copy content or view source');
+		return false;
+     }else
+     	return true;
+     }
+}
+
+
+/*For contenteditable tags*/
+function wccp_free_iscontenteditable(e)
+{
+	var e = e || window.event; // also there is no e.target property in IE. instead IE uses window.event.srcElement
+  	
+	var target = e.target || e.srcElement;
+
+	var elemtype = e.target.nodeName;
+	
+	elemtype = elemtype.toUpperCase();
+	
+	var iscontenteditable = "false";
+		
+	if(typeof target.getAttribute!="undefined" ) iscontenteditable = target.getAttribute("contenteditable"); // Return true or false as string
+	
+	var iscontenteditable2 = false;
+	
+	if(typeof target.isContentEditable!="undefined" ) iscontenteditable2 = target.isContentEditable; // Return true or false as boolean
+
+	if(target.parentElement.isContentEditable) iscontenteditable2 = true;
+	
+	if (iscontenteditable == "true" || iscontenteditable2 == true)
+	{
+		if(typeof target.style!="undefined" ) target.style.cursor = "text";
+		
+		return true;
+	}
+}
+
+////////////////////////////////////
+function disable_copy(e)
+{	
+	var e = e || window.event; // also there is no e.target property in IE. instead IE uses window.event.srcElement
+	
+	var elemtype = e.target.tagName;
+	
+	elemtype = elemtype.toUpperCase();
+	
+	if (elemtype == "TEXT" || elemtype == "TEXTAREA" || elemtype == "INPUT" || elemtype == "PASSWORD" || elemtype == "SELECT" || elemtype == "OPTION" || elemtype == "EMBED")
+	{
+		elemtype = 'TEXT';
+	}
+	
+	if(wccp_free_iscontenteditable(e)) return true;
+	
+	var isSafari = /Safari/.test(navigator.userAgent) && /Apple Computer/.test(navigator.vendor);
+	
+	var checker_IMG = '';
+	if (elemtype == "IMG" && checker_IMG == 'checked' && e.detail >= 2) {show_wpcp_message(alertMsg_IMG);return false;}
+	if (elemtype != "TEXT")
+	{
+		if (smessage !== "" && e.detail == 2)
+			show_wpcp_message(smessage);
+		
+		if (isSafari)
+			return true;
+		else
+			return false;
+	}	
+}
+
+//////////////////////////////////////////
+function disable_copy_ie()
+{
+	var e = e || window.event;
+	var elemtype = window.event.srcElement.nodeName;
+	elemtype = elemtype.toUpperCase();
+	if(wccp_free_iscontenteditable(e)) return true;
+	if (elemtype == "IMG") {show_wpcp_message(alertMsg_IMG);return false;}
+	if (elemtype != "TEXT" && elemtype != "TEXTAREA" && elemtype != "INPUT" && elemtype != "PASSWORD" && elemtype != "SELECT" && elemtype != "OPTION" && elemtype != "EMBED")
+	{
+		return false;
+	}
+}	
+function reEnable()
+{
+	return true;
+}
+document.onkeydown = disableEnterKey;
+document.onselectstart = disable_copy_ie;
+if(navigator.userAgent.indexOf('MSIE')==-1)
+{
+	document.onmousedown = disable_copy;
+	document.onclick = reEnable;
+}
+function disableSelection(target)
+{
+    //For IE This code will work
+    if (typeof target.onselectstart!="undefined")
+    target.onselectstart = disable_copy_ie;
+    
+    //For Firefox This code will work
+    else if (typeof target.style.MozUserSelect!="undefined")
+    {target.style.MozUserSelect="none";}
+    
+    //All other  (ie: Opera) This code will work
+    else
+    target.onmousedown=function(){return false}
+    target.style.cursor = "default";
+}
+//Calling the JS function directly just after body load
+window.onload = function(){disableSelection(document.body);};
+
+//////////////////special for safari Start////////////////
+var onlongtouch;
+var timer;
+var touchduration = 1000; //length of time we want the user to touch before we do something
+
+var elemtype = "";
+function touchstart(e) {
+	var e = e || window.event;
+  // also there is no e.target property in IE.
+  // instead IE uses window.event.srcElement
+  	var target = e.target || e.srcElement;
+	
+	elemtype = window.event.srcElement.nodeName;
+	
+	elemtype = elemtype.toUpperCase();
+	
+	if(!wccp_pro_is_passive()) e.preventDefault();
+	if (!timer) {
+		timer = setTimeout(onlongtouch, touchduration);
+	}
+}
+
+function touchend() {
+    //stops short touches from firing the event
+    if (timer) {
+        clearTimeout(timer);
+        timer = null;
+    }
+	onlongtouch();
+}
+
+onlongtouch = function(e) { //this will clear the current selection if anything selected
+	
+	if (elemtype != "TEXT" && elemtype != "TEXTAREA" && elemtype != "INPUT" && elemtype != "PASSWORD" && elemtype != "SELECT" && elemtype != "EMBED" && elemtype != "OPTION")	
+	{
+		if (window.getSelection) {
+			if (window.getSelection().empty) {  // Chrome
+			window.getSelection().empty();
+			} else if (window.getSelection().removeAllRanges) {  // Firefox
+			window.getSelection().removeAllRanges();
+			}
+		} else if (document.selection) {  // IE?
+			document.selection.empty();
+		}
+		return false;
+	}
+};
+
+document.addEventListener("DOMContentLoaded", function(event) { 
+    window.addEventListener("touchstart", touchstart, false);
+    window.addEventListener("touchend", touchend, false);
+});
+
+function wccp_pro_is_passive() {
+
+  var cold = false,
+  hike = function() {};
+
+  try {
+	  const object1 = {};
+  var aid = Object.defineProperty(object1, 'passive', {
+  get() {cold = true}
+  });
+  window.addEventListener('test', hike, aid);
+  window.removeEventListener('test', hike, aid);
+  } catch (e) {}
+
+  return cold;
+}
+/*special for safari End*/
+</script>
+<script id="wpcp_disable_Right_Click" type="text/javascript">
+document.ondragstart = function() { return false;}
+	function nocontext(e) {
+	   return false;
+	}
+	document.oncontextmenu = nocontext;
+</script>
+<style>
+.unselectable
+{
+-moz-user-select:none;
+-webkit-user-select:none;
+cursor: default;
+}
+html
+{
+-webkit-touch-callout: none;
+-webkit-user-select: none;
+-khtml-user-select: none;
+-moz-user-select: none;
+-ms-user-select: none;
+user-select: none;
+-webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+</style>
+<script id="wpcp_css_disable_selection" type="text/javascript">
+var e = document.getElementsByTagName('body')[0];
+if(e)
+{
+	e.setAttribute('unselectable',"on");
+}
+</script>
+
+	<script type="text/javascript">var ajaxurl = 'https://cepformentera.caib.es/wp-admin/admin-ajax.php';</script>
+
+<style type="text/css">
+		ul.cnss-social-icon li.cn-fa-icon a:hover{opacity: 0.7!important;color:#ffffff!important;}
+		</style><style type="text/css" media="print">#wpadminbar { display:none; }</style>
+	<style type="text/css" media="screen">
+	html { margin-top: 32px !important; }
+	* html body { margin-top: 32px !important; }
+	@media screen and ( max-width: 782px ) {
+		html { margin-top: 46px !important; }
+		* html body { margin-top: 46px !important; }
+	}
+</style>
+	
+</head>
+
+<body class="bp-legacy page-template-default page page-id-3296 page-child parent-pageid-3040 admin-bar no-customize-support cookies-not-set unselectable elementor-default elementor-kit-2294 no-js">
+        <div id="page" class="hfeed site">
+            
+        <header id="header" class="site-header" role="banner">
+            <div class="row">
+                <div class="large-12 small-12 columns">
+                    
+                    
+    <!-- Caixa amb el nom del centre -->
+    <div class="hide-for-small large-3 columns">
+        <div class="row">
+            <div class="box-title large-6 columns">
+                <div class="box-content">
+                    <div>
+                        <a style="font-size:2.5vw"
+                           href="../../index.html">
+                            CEP de <br />
+Formentera                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- Caixa amb la descripció del centre -->
+            <div class="box-description large-6 columns">
+                <div class="box-content">
+                    <div>
+                                                    <a style="font-size:2vw"
+                               href="https://intranet.caib.es/sites/formaciodelprofessorat/ca/portada/?campa=yes" >
+                                Servei de Formació Permanent del Professorat                            </a>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box-image hide-for-small large-7 columns">
+        <!-- Imatge/Carrusel -->
+                        <div class='box-content-slider'>
+                    
+	<div class="slideshow_container slideshow_container_style-light" style="height: 220px; " data-slideshow-id="3066" data-style-name="style-light" data-style-version="2.3.1" >
+
+					<div class="slideshow_loading_icon"></div>
+		
+		<div class="slideshow_content" style="display: none;">
+
+			<div class="slideshow_view">
+				<div class="slideshow_slide slideshow_slide_image">
+					<a href="../../formacions/formacio-en-xarxa/index.html" target="_self" >						<img src="../../wp-content/uploads/sites/91/2026/10/carrusel-formacio-en-xarxa.jpg" alt="Formació en xarxa: proposau la vostra formació amb docents d'altres centres. Sol·licituds al CEP del 15 d'octubre al 15 de desembre." width="1800" height="600" />
+					</a>					<div class="slideshow_description_box slideshow_transparent">
+						<div class="slideshow_title"><a href="../../formacions/formacio-en-xarxa/index.html" target="_self" >Formació en xarxa</a></div>											</div>
+				</div>
+
+						<div style="clear: both;"></div></div><div class="slideshow_view">
+				<div class="slideshow_slide slideshow_slide_image">
+											<img src="../../wp-content/uploads/sites/91/2026/10/carrusel-01-docents-treballant-1.jpg" alt="Docents treballant en grup al voltant d’una taula durant una formació del CEP de Formentera" width="1800" height="600" />
+										<div class="slideshow_description_box slideshow_transparent">
+						<div class="slideshow_title">Docents treballant en equip</div>											</div>
+				</div>
+
+						<div style="clear: both;"></div></div><div class="slideshow_view">
+				<div class="slideshow_slide slideshow_slide_image">
+											<img src="../../wp-content/uploads/sites/91/2026/10/carrusel-02-far-de-la-mola.jpg" alt="Vista aèria del far de la Mola, a Formentera, damunt el penya-segat i la mar" width="1800" height="600" />
+										<div class="slideshow_description_box slideshow_transparent">
+						<div class="slideshow_title">Far de la Mola</div>											</div>
+				</div>
+
+						<div style="clear: both;"></div></div><div class="slideshow_view">
+				<div class="slideshow_slide slideshow_slide_image">
+											<img src="../../wp-content/uploads/sites/91/2026/10/carrusel-03-sessio-al-centre.jpg" alt="Sessió de formació amb un grup nombrós de docents treballant en equips en una aula" width="1800" height="600" />
+										<div class="slideshow_description_box slideshow_transparent">
+						<div class="slideshow_title">Sessió de formació al centre</div>											</div>
+				</div>
+
+						<div style="clear: both;"></div></div><div class="slideshow_view">
+				<div class="slideshow_slide slideshow_slide_image">
+											<img src="../../wp-content/uploads/sites/91/2026/10/carrusel-04-penya-segats.jpg" alt="Penya-segats de Formentera vora la mar, amb el cel blau" width="1800" height="600" />
+										<div class="slideshow_description_box slideshow_transparent">
+						<div class="slideshow_title">Penya-segats de Formentera</div>											</div>
+				</div>
+
+						<div style="clear: both;"></div></div><div class="slideshow_view">
+				<div class="slideshow_slide slideshow_slide_image">
+											<img src="../../wp-content/uploads/sites/91/2026/10/carrusel-05-material-a-l-aula.jpg" alt="Docents preparant material didàctic damunt una taula durant una formació" width="1800" height="600" />
+										<div class="slideshow_description_box slideshow_transparent">
+						<div class="slideshow_title">Material per a l’aula</div>											</div>
+				</div>
+
+						<div style="clear: both;"></div></div>
+		</div>
+
+		<div class="slideshow_controlPanel slideshow_transparent" style="display: none;"><ul><li class="slideshow_togglePlay" data-play-text="Reprodueix" data-pause-text="Pausa"></li></ul></div>
+
+		<div class="slideshow_button slideshow_previous slideshow_transparent" role="button" data-previous-text="Anterior" style="display: none;"></div>
+		<div class="slideshow_button slideshow_next slideshow_transparent" role="button" data-next-text="Següent" style="display: none;"></div>
+
+		<div class="slideshow_pagination" style="display: none;" data-go-to-text="Vés a la diapositiva"><div class="slideshow_pagination_center"></div></div>
+
+		<!-- WordPress Slideshow Version 2.3.1 -->
+
+			</div>
+
+                </div>
+                </div>
+
+    <!-- Logo i nom per mobils -->
+    <div class="small-12 columns box-titlemobile show-for-small">
+        <div class="box-titlemobile-inner row">
+            <div class="box-titlemobile-logo">
+                <img src="../../wp-content/uploads/sites/91/2024/07/Logo-CEP_FORMENTERA.png">
+            </div>
+            <div class="box-titlemobile-schoolName">
+                <a href="../../index.html">
+                    <span>Centre de Professorat de Formentera</span>
+                </a><br>
+                                <span id="schoolCity">Formentera</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Graella d'icones -->
+    <div id="box-grid" class="box-grid large-2 small-12 columns">
+        <div class="box-content-grid row icon-box">
+            <div class="topicons large-4 small-4 columns show-for-small">
+                                    <button id="icon-email" onclick="window.location.href='mailto:cep@cepformentera.cat'" class="dashicons dashicons-email">
+                                    <span class="text_icon">Correu</span>
+                </button>
+            </div>
+
+            <div class="topicons large-4 small-4 columns show-for-small">
+                                        <button id="icon-maps" title="Mapa" onclick="window.open('https://www.google.com/maps/place/CEP+de+Formentera/@38.7076515,1.4257382,20z/data=!4m15!1m8!3m7!1s0x129959407a2392b9:0xbed39075cdf05ab7!2sAv.+Porto-Sal%C3%A8,+87,+07860+Sant+Francesc+de+Formentera,+Illes+Balears!3b1!8m2!3d38.7076017!4d1.425996!16s%2Fg%2F11v3j2_zfn!3m5!1s0x129959afa2d43367:0x854c14e8bbf84756!8m2!3d38.70764!4d1.425835!16s%2Fg%2F11h192hbx_?entry=ttu&g_ep=EgoyMDI2MDkxNi4wIKXMDSoASAFQAw%3D%3D','_blank')" class="dashicons dashicons-location-alt">
+                                        <span class="text_icon">Mapa</span>
+                </button>
+            </div>
+
+            <div class="topicons large-4 small-4 columns show-for-small">
+                <button id="icon-phone" title="Trucar" onclick="window.location.href='tel:628010092   '" class="dashicons dashicons-phone">
+                    <span class="text_icon">628010092   </span>
+                </button>
+            </div>
+
+            <div class="topicons small-4 large-4 columns"><button id="icon-11" title="WhatsApp" onclick="window.open('https://wa.me/34628010092', '_blank')" class="dashicons dashicons-format-chat" _blank><span style="font-size: 1vw;" class="text_icon">WhatsApp</span></button></div><div class="topicons small-4 large-4 columns"><button id="icon-12" title="Bústia" onclick="window.open('https://cepformentera.caib.es/bustia/', '_self')" class="dashicons dashicons-testimonial" _self><span style="font-size: 1vw;" class="text_icon">Bústia</span></button></div>
+            <div class="topicons small-4 large-4 columns">
+                <button id="icon-13" class="dashicons dashicons-search" title="CERCA" onclick="cerca_toggle();">
+                    <span class="text_icon">cerca</span>
+                </button>
+            </div>
+
+            <div id="search-panel" class="small-12 large-12 columns">
+                <form role="search" method="get" class="search-form" action="https://cepformentera.caib.es">
+                    <input type="search" class="search-field" placeholder="Cerca i pulsa enter…" value="" name="s" title="Cerca:">
+                    <input type="submit" style="position: absolute; left: -9999px; width: 1px; height: 1px;">
+                </form>
+            </div>
+
+            <div class="topicons small-4 large-4 columns"><button id="icon-21" title="Moodle" onclick="window.open('https://fweib3.caib.es/', '_blank')" class="dashicons dashicons-welcome-learn-more" _blank><span style="font-size: 1vw;" class="text_icon">Moodle</span></button></div><div class="topicons small-4 large-4 columns"><button id="icon-22" title="Portal" onclick="window.open('https://www.caib.es/pfunciona/', '_blank')" class="dashicons dashicons-id" _blank><span style="font-size: 1vw;" class="text_icon">Portal</span></button></div>
+            <div class="topicons small-4 large-4 columns">
+                <button id="icon-23" class="dashicons dashicons-menu"
+                   title="MENU"
+                   onclick="menu_toggle();">
+                   <span class="text_icon">menú</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+                    
+                </div><!-- .columns -->
+            </div><!-- .row -->
+        </header><!-- #header -->
+        
+                
+        <div id="main" class="wrapper">
+
+	<div id="primary" class="site-content">
+    
+    	<div id='menu-panel' class='large-12'><ul id="menu-espai-dels-docents-de-formentera" class="menu-principal"><li id="nav-menu-item-2776" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-home"><a href="../../index.html" class="menu-link main-menu-link">Inici</a></li>
+<li id="nav-menu-item-733" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="../../cep-formentera/index.html" class="menu-link main-menu-link">L&#8217;equip</a>
+<ul class="sub-menu menu-odd  menu-depth-1">
+	<li id="nav-menu-item-2538" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../eleccions-al-cosell-de-cep/index.html" class="menu-link sub-menu-link">Consell de CEP</a></li>
+	<li id="nav-menu-item-3224" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../cep-formentera/projecte-educatiu/index.html" class="menu-link sub-menu-link">Projecte Educatiu</a></li>
+</ul>
+</li>
+<li id="nav-menu-item-753" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="../../formacions/index.html" class="menu-link main-menu-link">Formacions</a>
+<ul class="sub-menu menu-odd  menu-depth-1">
+	<li id="nav-menu-item-3306" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"><a href="../../formacions/index.html" class="menu-link sub-menu-link">Totes les formacions</a></li>
+	<li id="nav-menu-item-3193" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../formacions/convocatories/index.html" class="menu-link sub-menu-link">Convocatòries obertes</a></li>
+	<li id="nav-menu-item-3186" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../formacions/formacio-en-xarxa/index.html" class="menu-link sub-menu-link">Formació en xarxa</a></li>
+	<li id="nav-menu-item-3233" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../formacions/coordinacio-centres/index.html" class="menu-link sub-menu-link">Coordinació amb els centres</a></li>
+</ul>
+</li>
+<li id="nav-menu-item-3059" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current_page_parent current_page_ancestor menu-item-has-children"><a title="Itineraris d’aprenentatge del CEP de Formentera" href="../../itineraris-aprenentatge/index.html" class="menu-link main-menu-link">Itineraris d’aprenentatge</a>
+<ul class="sub-menu menu-odd  menu-depth-1">
+	<li id="nav-menu-item-3262" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"><a target="_blank" href="https://lesmoes-create.github.io/illa-que-apren/" class="menu-link sub-menu-link">Formentera, illa que aprèn (comprensió lectora)</a></li>
+	<li id="nav-menu-item-3263" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"><a href="../../itineraris-aprenentatge/index.html#cami-matematic" class="menu-link sub-menu-link">El camí matemàtic (en preparació)</a></li>
+	<li id="nav-menu-item-3270" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom"><a href="../../itineraris-aprenentatge/ia-amb-google/index.html" class="menu-link sub-menu-link">IA amb Google (autoformació)</a></li>
+	<li id="nav-menu-item-3303" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-custom menu-item-object-custom current-menu-item"><a href="../../itineraris-aprenentatge/aprenentatge-servei/index.html" class="menu-link sub-menu-link">Aprenentatge servei a l&#8217;illa</a></li>
+</ul>
+</li>
+<li id="nav-menu-item-3023" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../guies-docents/index.html" class="menu-link main-menu-link">Guies docents</a></li>
+<li id="nav-menu-item-3093" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../aula-del-futur/index.html" class="menu-link main-menu-link">Aula del Futur</a></li>
+<li id="nav-menu-item-3094" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../us-responsable-ia/index.html" class="menu-link main-menu-link">IA responsable</a></li>
+<li id="nav-menu-item-3095" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children"><a href="../../eines-i-recursos/index.html" class="menu-link main-menu-link">Recursos</a>
+<ul class="sub-menu menu-odd  menu-depth-1">
+	<li id="nav-menu-item-3096" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../reserva-i-prestec/index.html" class="menu-link sub-menu-link">Reserva d&#8217;espais i préstec</a></li>
+	<li id="nav-menu-item-3118" class="sub-menu-item  menu-item-odd menu-item-depth-1 menu-item menu-item-type-post_type menu-item-object-page"><a href="../../eines-i-recursos/nous-a-formentera/index.html" class="menu-link sub-menu-link">Nous a Formentera</a></li>
+</ul>
+</li>
+<li id="nav-menu-item-3032" class="main-menu-item  menu-item-even menu-item-depth-0 menu-item menu-item-type-post_type menu-item-object-page"><a title="Bústia de propostes del CEP de Formentera" href="../../bustia/index.html" class="menu-link main-menu-link">Propostes</a></li>
+</ul></div>
+		<ul class="breadcrumb-trail breadcrumbs"><li class="trail-begin"><a href="../../index.html" title="Centre de Professorat de Formentera" rel="home">Inici</a></li>
+			 <a href="../../itineraris-aprenentatge/index.html" title="Itineraris d&#8217;aprenentatge">Itineraris d&#8217;aprenentatge</a>
+			 <li class="trail-end">Aprenentatge servei a l&#8217;illa de Formentera</li>
+		</ul>    
+        <div id="content" role="main">
+        	<div class="row">
+                <div class="large-9 small-12 push-3 columns">
+                
+                                 
+					
+    
+
+	       
+		                      
+        
+        <article id="post-3296" class="post-3296 page type-page status-publish has-post-thumbnail hentry">
+            <div class="entry-body">
+
+            	        <header class="entry-header">
+            <h1 class="entry-title">Aprenentatge servei a l&#8217;illa de Formentera</h1>
+        </header><!-- .entry-header -->
+
+                <div class="entry-content">
+                    
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;1,8..60,400');
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700');
+.cepaps{--navy: #12305A; --navy2: #0B2240; --teal: #2F6F7A; --teal-soft: #E3EEEF; --gold: #B8902B; --gold-ink: #86671A; --cream: #F5F1E8; --sand: #E7DEC9; --ink: #1F2933; --ink2: #4A5563; --serif: 'Source Serif 4',Georgia,serif; --r: 12px;}
+.cepaps *,.cepaps ::before,.cepaps ::after{box-sizing: border-box;}
+.cepaps{scroll-behavior: smooth; text-size-adjust: 100%;}
+@media (prefers-reduced-motion: reduce){.cepaps{scroll-behavior: auto;}
+.cepaps *{transition: none !important;}
+}
+.cepaps{margin: 0px; background: rgb(253, 252, 249); color: var(--ink) !important; font-family: Barlow, "Segoe UI", Arial, sans-serif !important; font-size: 18px; line-height: 1.6;}
+.cepaps img{max-width: 100%; display: block;}
+.cepaps a{color: var(--navy) !important; text-underline-offset: 0.2em;}
+.cepaps :focus-visible{outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px;}
+.cepaps .skip{position: absolute; left: -999px; top: 8px; background: var(--navy); color: rgb(255, 255, 255) !important; padding: 8px 14px; border-radius: 6px; z-index: 9;}
+.cepaps .skip:focus{left: 8px;}
+.cepaps .wrap{max-width: 1120px; margin: 0px auto; padding: 0px clamp(18px, 4vw, 36px);}
+.cepaps h1,.cepaps h2,.cepaps h3{font-family: var(--serif) !important; font-weight: 600; color: var(--navy) !important; margin: 0px;}
+.cepaps h2{font-size: clamp(28px, 3.2vw, 36px); line-height: 1.12; margin-bottom: 14px;}
+.cepaps h3{font-size: 22px; line-height: 1.25; margin-bottom: 6px;}
+.cepaps .lead{max-width: 62ch; color: var(--ink2) !important; margin: 0px;}
+.cepaps .sec{margin-top: clamp(64px, 9vw, 104px);}
+.cepaps .bar{background: rgb(253, 252, 249); border-bottom: 1px solid var(--sand);}
+.cepaps .bar .wrap{display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px;}
+.cepaps .bar .brand img{height: 38px; width: auto;}
+.cepaps .bar nav{display: flex; gap: 22px; font-size: 16px; font-weight: 500;}
+.cepaps .bar nav a{text-decoration: none;}
+.cepaps .bar nav a:hover{text-decoration: underline;}
+.cepaps .hero{display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1.05fr); gap: clamp(24px, 5vw, 64px); align-items: center; padding: clamp(28px, 5vw, 56px) 0px 0px;}
+.cepaps .hero .seal{width: 92px; height: 92px; margin-bottom: 22px;}
+.cepaps .hero h1{font-size: clamp(36px, 4.6vw, 54px); line-height: 1.05; letter-spacing: -0.01em; margin-bottom: 10px;}
+.cepaps .hero .sub{font-family: var(--serif) !important; font-style: italic; font-size: 24px; color: var(--teal) !important; margin: 0px 0px 18px; line-height: 1.3;}
+.cepaps .hero p.txt{margin: 0px; max-width: 44ch; font-size: 20px; color: var(--ink2) !important;}
+.cepaps .hero .ctas{display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px;}
+.cepaps .gravat{margin: 0px; position: relative;}
+.cepaps .gravat .plate{background: var(--cream); border-radius: var(--r); padding: clamp(14px, 2.4vw, 28px); box-shadow: rgba(18, 48, 90, 0.08) 0px 0px 0px 1px inset;}
+.cepaps .gravat img{width: 100%; height: auto;}
+.cepaps .gravat figcaption{font-size: 14px; color: var(--ink2) !important; margin-top: 10px; line-height: 1.45;}
+.cepaps .btn{display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border: 1px solid var(--navy); border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 17px; color: var(--navy) !important; background: rgb(255, 255, 255); cursor: pointer; font-family: inherit !important; line-height: 1.2; white-space: nowrap; transition: background 0.2s, transform 0.1s;}
+.cepaps .btn:hover{background: var(--cream);}
+.cepaps .btn:active{transform: translateY(1px);}
+.cepaps .btn.pri{background: var(--navy); color: rgb(255, 255, 255) !important; border-color: var(--navy);}
+.cepaps .btn.pri:hover{background: var(--navy2);}
+.cepaps .ico{width: 20px; height: 20px; flex: 0 0 auto;}
+.cepaps .eq{display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 20px; align-items: start; margin: 26px 0px 0px;}
+.cepaps .eq > div{border-top: 3px solid var(--teal); padding-top: 14px;}
+.cepaps .eq > div.res{border-top-color: var(--gold);}
+.cepaps .eq b{display: block; font-family: var(--serif) !important; font-weight: 600; font-size: 24px; color: var(--navy) !important; margin-bottom: 6px;}
+.cepaps .eq span{display: block; color: var(--ink2) !important;}
+.cepaps .eq i{font-style: normal; font-family: var(--serif) !important; font-size: 40px; line-height: 1; color: var(--gold) !important; padding-top: 22px;}
+.cepaps .qui{margin: 30px 0px 0px; padding: 18px 22px; background: var(--teal-soft); border-radius: var(--r); max-width: none;}
+.cepaps .video{position: relative; padding-top: 56.25%; border-radius: var(--r); overflow: hidden; background: var(--navy2); margin-top: 22px;}
+.cepaps .video iframe{position: absolute; inset: 0px; width: 100%; height: 100%; border: 0px;}
+.cepaps .fotos{display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 240px 240px; gap: 10px; margin: 26px 0px 0px;}
+.cepaps .fotos figure{margin: 0px; overflow: hidden; border-radius: 10px; background: var(--sand);}
+.cepaps .fotos figure:first-child{grid-row: span 2;}
+.cepaps .fotos img{width: 100%; height: 100%; object-fit: cover;}
+.cepaps .cap{font-size: 15px; color: var(--ink2) !important; margin: 10px 0px 0px;}
+.cepaps .claus{display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 20px 0px 0px; padding: 0px; list-style: none;}
+.cepaps .claus li{background: var(--cream); border-left: 4px solid var(--teal); border-radius: 0px 10px 10px 0px; padding: 18px 20px;}
+.cepaps .claus b{display: block; color: var(--navy) !important; margin-bottom: 2px;}
+.cepaps .lleg{display: flex; flex-wrap: wrap; gap: 22px; margin: 16px 0px 0px; font-size: 16px; color: var(--ink2) !important;}
+.cepaps .lleg span{display: inline-flex; align-items: center; gap: 8px;}
+.cepaps .crono{list-style: none; margin: 26px 0px 0px; padding: 0px; position: relative;}
+.cepaps .crono::before{content: ""; position: absolute; left: 11px; top: 10px; bottom: 30px; width: 2px; background: var(--sand);}
+.cepaps .crono li{position: relative; padding: 0px 0px 26px 46px;}
+.cepaps .crono li:last-child{padding-bottom: 0px;}
+.cepaps .dot{position: absolute; left: 2px; top: 6px; width: 20px; height: 20px; border-radius: 50%;}
+.cepaps .lleg .dot{position: static; width: 16px; height: 16px; display: inline-block;}
+.cepaps .dot.ind{background: rgb(255, 255, 255); border: 3px solid var(--gold);}
+.cepaps .dot.grup{background: var(--navy); border: 3px solid var(--navy);}
+.cepaps .dot.fi{background: var(--gold); border: 3px solid var(--gold);}
+.cepaps .quan{font-weight: 700; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-ink) !important; margin: 0px;}
+.cepaps .g .quan{color: var(--navy) !important;}
+.cepaps .que{font-weight: 600; font-size: 19px; margin: 2px 0px;}
+.cepaps .det{color: var(--ink2) !important; margin: 0px; max-width: 58ch;}
+.cepaps .nota{background: var(--cream); border-radius: 10px; padding: 16px 20px; margin: 30px 0px 0px;}
+.cepaps .forms{margin: 22px 0px 0px; border-top: 1px solid var(--sand);}
+.cepaps .forms a{display: grid; grid-template-columns: 150px 1fr auto; align-items: center; gap: 16px; text-decoration: none; border-bottom: 1px solid var(--sand); padding: 18px 4px; color: var(--ink) !important; transition: background 0.2s;}
+.cepaps .forms a:hover{background: var(--cream);}
+.cepaps .forms small{font-size: 15px; color: var(--ink2) !important;}
+.cepaps .forms b{font-family: var(--serif) !important; font-weight: 600; font-size: 22px; color: var(--navy) !important;}
+.cepaps .forms span{display: inline-flex; align-items: center; gap: 6px; font-size: 16px; color: var(--navy) !important; font-weight: 600;}
+.cepaps .idees{background: var(--navy); color: rgb(230, 236, 244) !important; border-radius: calc(var(--r) + 4px); padding: clamp(28px, 5vw, 56px);}
+.cepaps .idees h2,.cepaps .idees h3{color: rgb(255, 255, 255) !important;}
+.cepaps .idees .lead{color: rgb(201, 213, 228) !important;}
+.cepaps .idees a{color: rgb(255, 255, 255) !important;}
+.cepaps .tria{display: grid; grid-template-columns: repeat(2, 1fr); gap: 0px 32px; margin: 26px 0px 0px; padding: 0px; list-style: none; border-top: 1px solid rgba(255, 255, 255, 0.18);}
+.cepaps .tria li{border-bottom: 1px solid rgba(255, 255, 255, 0.18);}
+.cepaps .tria a{display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 2px; text-decoration: none;}
+.cepaps .tria a:hover b{text-decoration: underline;}
+.cepaps .tria b{font-family: var(--serif) !important; font-weight: 500; font-size: 20px; line-height: 1.3; color: rgb(255, 255, 255) !important;}
+.cepaps .tria small{display: block; font-size: 15px; color: rgb(175, 192, 214) !important; margin-top: 3px;}
+.cepaps .tria .ico{color: rgb(231, 199, 102) !important;}
+.cepaps .cerca{margin: 44px 0px 0px; background: rgb(253, 252, 249); color: var(--ink) !important; border-radius: var(--r); padding: clamp(20px, 3vw, 32px);}
+.cepaps .cerca h3{color: var(--navy) !important;}
+.cepaps .filtres{display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0px 0px;}
+.cepaps .chip{font-style: inherit; font-variant: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit !important; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 15px; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--sand); background: rgb(255, 255, 255); color: var(--navy) !important; cursor: pointer;}
+.cepaps .chip[aria-pressed="true"]{background: var(--navy); border-color: var(--navy); color: rgb(255, 255, 255) !important;}
+.cepaps .camp{display: grid; grid-template-columns: minmax(0px, 2fr) minmax(0px, 1fr); gap: 14px; margin: 18px 0px 0px;}
+.cepaps .camp label{display: block; font-size: 15px; font-weight: 600; color: var(--ink2) !important; margin-bottom: 6px;}
+.cepaps .camp input,.cepaps .camp select{width: 100%; font-style: inherit; font-variant: inherit; font-weight: inherit; font-stretch: inherit; line-height: inherit; font-family: inherit !important; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; font-size: 17px; padding: 11px 14px; border: 1px solid rgb(185, 176, 156); border-radius: 8px; background: rgb(255, 255, 255); color: var(--ink) !important;}
+.cepaps .compte{font-size: 15px; color: var(--ink2) !important; margin: 18px 0px 0px;}
+.cepaps .llista{list-style: none; margin: 8px 0px 0px; padding: 0px;}
+.cepaps .llista li{border-bottom: 1px solid var(--sand);}
+.cepaps .llista a{display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 14px 2px; text-decoration: none; color: var(--ink) !important;}
+.cepaps .llista a:hover b{text-decoration: underline;}
+.cepaps .llista b{font-weight: 600; color: var(--navy) !important;}
+.cepaps .llista small{display: block; font-size: 15px; color: var(--ink2) !important; margin-top: 2px;}
+.cepaps .llista .ico{color: var(--gold-ink) !important;}
+.cepaps .mes{margin-top: 18px;}
+.cepaps .buit{padding: 18px 2px; color: var(--ink2) !important;}
+.cepaps .font{font-size: 14px; color: rgb(175, 192, 214) !important; margin: 20px 0px 0px;}
+.cepaps .docs{display: grid; grid-template-columns: minmax(0px, 1fr) minmax(0px, 1.4fr); gap: clamp(24px, 4vw, 48px); margin: 22px 0px 0px;}
+.cepaps .docs .prog{display: flex; flex-direction: column; gap: 12px; align-items: flex-start;}
+.cepaps .guies{list-style: none; margin: 0px; padding: 0px; border-top: 1px solid var(--sand);}
+.cepaps .guies li{border-bottom: 1px solid var(--sand);}
+.cepaps .guies a{display: block; padding: 14px 2px; text-decoration: none; color: var(--ink) !important;}
+.cepaps .guies a:hover b{text-decoration: underline;}
+.cepaps .guies b{display: block; font-weight: 600; color: var(--navy) !important;}
+.cepaps .guies small{font-size: 15px; color: var(--ink2) !important;}
+.cepaps .guies-cap{font-size: 15px; font-weight: 600; color: var(--ink2) !important; margin: 0px 0px 8px;}
+.cepaps .share{display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 64px 0px 0px; padding: 22px 0px 0px; border-top: 1px solid var(--sand);}
+.cepaps .share p{margin: 0px 8px 0px 0px; font-weight: 600; color: var(--navy) !important;}
+.cepaps .share .btn{font-size: 16px; padding: 9px 14px;}
+.cepaps .fonts{font-size: 15px; color: var(--ink2) !important; margin: 26px 0px 0px; max-width: 90ch;}
+.cepaps footer{margin: 56px 0px 0px; background: var(--navy2); color: rgb(201, 213, 228) !important; font-size: 15px;}
+.cepaps footer .wrap{display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; padding-top: 26px; padding-bottom: 26px;}
+.cepaps footer a{color: rgb(255, 255, 255) !important;}
+.cepaps .ink{width: 100%; height: auto; display: block;}
+.cepaps .ink.gp{max-width: 260px; margin: 0px auto; opacity: 0.92;}
+.cepaps .ink.gp[src*="dona-filant"]{max-width: 200px;}
+.cepaps .ink.gp[src*="moli"]{margin: 18px 0px 0px; max-width: 220px;}
+.cepaps .cap-g{font-size: 14px; color: var(--ink2) !important; margin: 8px 0px 0px; line-height: 1.45;}
+.cepaps .qui-g{display: grid; grid-template-columns: minmax(0px, 1.2fr) minmax(0px, 1fr); gap: clamp(20px, 4vw, 48px); align-items: center; margin: 34px 0px 0px;}
+.cepaps .qui-g .qui{margin: 0px;}
+.cepaps .split{display: grid; grid-template-columns: minmax(0px, 0.85fr) minmax(0px, 1.15fr); gap: clamp(24px, 5vw, 64px); align-items: start;}
+.cepaps .split.rev{grid-template-columns: minmax(0px, 1.15fr) minmax(0px, 0.85fr);}
+.cepaps .split figure{margin: 0px;}
+.cepaps .split .sticky{position: sticky; top: 24px;}
+.cepaps .resultats{list-style: none; margin: 20px 0px 0px; padding: 0px; border-top: 1px solid var(--sand);}
+.cepaps .resultats li{padding: 16px 0px; border-bottom: 1px solid var(--sand);}
+.cepaps .resultats b{display: block; font-family: var(--serif) !important; font-weight: 600; font-size: 20px; color: var(--navy) !important;}
+.cepaps .mes-info{margin: 18px 0px 0px; font-size: 16px;}
+.cepaps .fase{font-family: var(--serif) !important; font-weight: 600; font-size: 20px; color: var(--teal) !important; margin: 34px 0px 0px;}
+.cepaps .fase + .crono{margin-top: 14px;}
+.cepaps .dot.inst{background: var(--teal); border: 3px solid var(--teal);}
+.cepaps .estat{display: inline-block; margin-left: 8px; font-size: 13px; letter-spacing: 0.04em; color: var(--teal) !important; text-transform: uppercase;}
+.cepaps .crono .fet .que,.cepaps .crono .fet .quan{opacity: 0.92;}
+.cepaps .crono a{color: var(--navy) !important;}
+.cepaps .cf-cap{display: grid; grid-template-columns: minmax(0px, 1fr) auto; gap: 32px; align-items: end;}
+.cepaps .cf-cap .ink.gp{max-width: 150px; margin: 0px;}
+.cepaps .cami{list-style: none; margin: 36px 0px 0px; padding: 0px; display: grid; grid-template-columns: repeat(3, minmax(0px, 1fr)); gap: 20px; position: relative; counter-reset: none;}
+.cepaps .cami::before{content: ""; position: absolute; top: 49px; left: 8%; right: 8%; border-top: 2px dashed rgb(201, 191, 166); z-index: 0;}
+.cepaps .etapa{position: relative; z-index: 1; background: rgb(255, 255, 255); border-radius: var(--r); padding: 18px 22px 22px; box-shadow: 0 1px 0 var(--sand),0 10px 30px -18px rgba(18,48,90,.35);}
+.cepaps .fita{display: flex; justify-content: flex-start; transform: translateY(0px); padding-top: 0px; margin: 0px 0px 6px;}
+.cepaps .num{display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; font-family: var(--serif) !important; font-weight: 600; font-size: 30px; color: rgb(255, 255, 255) !important; border: 5px solid var(--cream); margin-top: 0px;}
+.cepaps .e1 .num{background: var(--teal);}
+.cepaps .e2 .num{background: var(--navy);}
+.cepaps .e3 .num{background: var(--gold);}
+.cepaps .etapa h3{font-size: 23px; margin: 6px 0px 2px; color: var(--navy) !important;}
+.cepaps .etapa .sub{margin: 0px 0px 12px; color: var(--ink2) !important; font-size: 16px;}
+.cepaps .etapa ul{list-style: none; margin: 0px; padding: 0px;}
+.cepaps .etapa ul li{display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: center; padding: 9px 0px; border-top: 1px solid rgb(239, 232, 216); font-size: 17px; line-height: 1.35;}
+.cepaps .pi{width: 34px; height: 34px; padding: 7px; border-radius: 9px; box-sizing: border-box;}
+.cepaps .e1 .pi{background: var(--teal-soft); color: var(--teal) !important;}
+.cepaps .e2 .pi{background: rgb(227, 232, 240); color: var(--navy) !important;}
+.cepaps .e3 .pi{background: rgb(243, 235, 214); color: var(--gold-ink) !important;}
+.cepaps .servei{display: grid; grid-template-columns: minmax(0px, 0.8fr) minmax(0px, 2fr); gap: clamp(20px, 4vw, 44px); align-items: center; background: var(--navy); color: rgb(255, 255, 255) !important; border-radius: var(--r); padding: clamp(22px, 3vw, 34px); margin: 40px 0px 0px;}
+.cepaps .servei h3{color: rgb(255, 255, 255) !important; margin: 0px 0px 14px; font-size: 24px;}
+.cepaps .servei .ink.gp{max-width: 200px; margin: 0px; filter: brightness(0) invert(1); opacity: 0.85;}
+.cepaps .tipus{list-style: none; margin: 0px; padding: 0px; display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 14px;}
+.cepaps .servei-p{color: rgb(213, 221, 232) !important; font-size: 16px; line-height: 1.5; margin: 0px 0px 16px;}
+.cepaps .servei-p a{color: rgb(255, 255, 255) !important;}
+.cepaps .tipus li{background: rgba(255, 255, 255, 0.07); border-radius: 10px; padding: 18px;}
+.cepaps .tipus .ti{width: 30px; height: 30px; color: var(--gold) !important; display: block; margin-bottom: 10px;}
+.cepaps .tipus b{display: block; font-family: var(--serif) !important; font-weight: 600; font-size: 19px; margin-bottom: 4px;}
+.cepaps .tipus span{color: rgb(213, 221, 232) !important; font-size: 16px; line-height: 1.45;}
+.cepaps .xarxa{margin: 48px 0px 0px; text-align: center;}
+.cepaps .xarxa h3{font-size: 24px; margin: 0px 0px 4px; color: var(--navy) !important;}
+.cepaps .xarxa-t{color: var(--ink2) !important; margin: 0px 0px 8px;}
+.cepaps .hub{position: relative; width: min(100%, 600px); aspect-ratio: 1 / 1; margin: 0px auto;}
+.cepaps .fils{position: absolute; inset: 0px; width: 100%; height: 100%;}
+.cepaps .fils line{stroke: var(--teal); stroke-width: 0.35; stroke-dasharray: 1.2, 1.2; opacity: 0.7;}
+.cepaps .nucli{position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 30%; aspect-ratio: 1 / 1; border-radius: 50%; background: var(--navy); color: rgb(255, 255, 255) !important; display: grid; place-content: center; gap: 2px; box-shadow: rgba(18, 48, 90, 0.08) 0px 0px 0px 10px, rgba(18, 48, 90, 0.04) 0px 0px 0px 22px;}
+.cepaps .nucli b{font-family: var(--serif) !important; font-weight: 600; font-size: clamp(16px, 3.6vw, 22px);}
+.cepaps .nucli span{font-size: clamp(12px, 2.4vw, 14px); color: rgb(201, 211, 226) !important;}
+.cepaps .hub ul{list-style: none; margin: 0px; padding: 0px;}
+.cepaps .hub li{position: absolute; transform: translate(-50%, -50%); width: 24%; display: flex; flex-direction: column; align-items: center; gap: 6px;}
+.cepaps .nb{display: grid; place-items: center; width: clamp(44px, 10vw, 64px); aspect-ratio: 1 / 1; border-radius: 50%; background: rgb(255, 255, 255); border: 2px solid var(--teal); color: var(--teal) !important; box-shadow: rgba(18, 48, 90, 0.5) 0px 6px 16px -10px;}
+.cepaps .ni{width: 52%; height: 52%;}
+.cepaps .hub li b{font-size: clamp(12px, 2.6vw, 15px); line-height: 1.2; color: var(--navy) !important; font-weight: 600;}
+.cepaps .cf-links{display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0px 0px; justify-content: center;}
+@media (max-width: 860px){.cepaps .qui-g,.cepaps .split,.cepaps .split.rev,.cepaps .servei,.cepaps .cami,.cepaps .tipus,.cepaps .cf-cap{grid-template-columns: 1fr;}
+.cepaps .cami::before{inset: 20px auto 20px 31px; border-top: 0px; border-left: 2px dashed rgb(201, 191, 166);}
+.cepaps .cami{gap: 26px;}
+.cepaps .cf-cap .ink.gp{display: none;}
+.cepaps .split .sticky{position: static;}
+.cepaps .split figure{max-width: 520px;}
+.cepaps .bar nav{display: none;}
+.cepaps .hero{grid-template-columns: 1fr;}
+.cepaps .hero .seal{width: 72px; height: 72px; margin-bottom: 16px;}
+.cepaps .claus,.cepaps .tria{grid-template-columns: 1fr;}
+.cepaps .eq{grid-template-columns: 1fr; gap: 10px;}
+.cepaps .eq i{padding: 0px; font-size: 30px;}
+.cepaps .forms a{grid-template-columns: 1fr; gap: 4px;}
+.cepaps .fotos{grid-template-columns: 1fr 1fr; grid-template-rows: 280px 180px 180px;}
+.cepaps .fotos figure:first-child{grid-area: auto / span 2;}
+.cepaps .camp,.cepaps .docs{grid-template-columns: 1fr;}
+.cepaps .btn{white-space: normal;}
+.cepaps .idees{padding: 24px 16px; margin-left: -6px; margin-right: -6px;}
+.cepaps .cerca{padding: 18px 14px;}
+.cepaps .filtres{flex-wrap: nowrap; overflow-x: auto; margin-left: -14px; margin-right: -14px; padding: 0px 14px 6px; scroll-snap-type: x;}
+.cepaps .chip{white-space: nowrap; flex: 0 0 auto; scroll-snap-align: start;}
+}
+.cepaps{background:#FDFCF9;color:var(--ink);font-family:Barlow,'Segoe UI',Arial,sans-serif;font-size:18px;line-height:1.6;max-width:1120px;margin:0 auto}
+.cepaps h1,.cepaps h2,.cepaps h3{box-shadow:none!important;border:0!important;background:none!important;padding:0!important;text-transform:none!important;letter-spacing:0!important}
+.cepaps{container-type:inline-size}
+@container (max-width:900px){.cepaps .split{grid-template-columns:1fr!important;gap:18px!important}.cepaps .split>figure{max-width:360px;width:100%;margin:0 auto!important;position:static!important}}
+</style>
+<div class="cepaps"><div id="contingut" class="wrap">
+
+
+<section class="hero">
+  <div>
+    <img loading="lazy" class="seal" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/segell-aps.png" alt="Segell del programa Aprenentatge Servei Illa de Formentera" width="92" height="92">
+    <h1>Aprenentatge servei a l’illa de Formentera</h1>
+    <p class="sub">Curs 2026-2027</p>
+    <p class="txt">L’alumnat aprèn el que toca del currículum fent una feina que algú de l’illa necessita de veritat.</p>
+    <div class="ctas">
+      <a class="btn pri" href="#recorregut">El recorregut del curs</a>
+      <a class="btn" href="#idees">Idees d’altres projectes</a>
+    </div>
+  </div>
+  <figure class="gravat">
+    <div class="plate"><img loading="lazy" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/g-formentera-1782.webp" alt="Gravat del mapa de l’illa de Formentera, amb Espalmador i Espardell, de Tomás López (1782)" width="1200" height="1270" fetchpriority="high"></div>
+    <figcaption>Tomás López, <i>Mapa de la isla de Formentera, la de Espartell y la de Espalmador</i>, Madrid, 1782. Bibliothèque nationale de France, domini públic.</figcaption>
+  </figure>
+</section>
+
+<section class="sec">
+  <h2>Què és, en tres idees</h2>
+  <div class="eq">
+    <div><b>Aprenentatge</b><span>Continguts del currículum treballats des d’una perspectiva competencial.</span></div>
+    <i aria-hidden="true">+</i>
+    <div><b>Servei</b><span>Una necessitat real de l’entorn a la qual l’alumnat dona resposta.</span></div>
+    <i aria-hidden="true">=</i>
+    <div class="res"><b>Un sol projecte</b><span>Les dues coses es planifiquen i s’avaluen juntes.</span></div>
+  </div>
+  <div class="qui-g">
+    <p class="qui"><strong>Aquest curs hi participen</strong> el CEIP Sant Ferran de ses Roques, el CEIP Mestre Lluís Andreu i el Col·legi Virgen Milagrosa, amb el Parc Natural de ses Salines d’Eivissa i Formentera, el Consell de Formentera, el centre de dia i els centres per a majors de l’illa.</p>
+    <figure style="margin:0"><img class="ink gp" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/gravat-figuera.webp" alt="Gravat d’una figuera formenterenca amb els estalons que sostenen les branques" width="900" height="501" loading="lazy"></figure>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>El programa en un minut</h2>
+  <div class="video"><iframe src="https://player.vimeo.com/video/1236551282?dnt=1" allow="fullscreen; picture-in-picture" title="Aprenentatge Servei a Formentera" loading="lazy"></iframe></div>
+</section>
+
+<section class="sec split" id="don-venim">
+  <figure class="sticky"><img class="ink gp" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/gravat-sargantana.webp" alt="Gravat d’una sargantana pitiüsa damunt una fusta" width="900" height="674" loading="lazy"></figure>
+  <div>
+    <h2>D’on venim</h2>
+    <p class="lead">El curs 2025-2026 va ser la primera edició de l’aprenentatge servei al Parc Natural de ses Salines a Formentera. Hi varen participar prop de 80 alumnes de l’illa.</p>
+    <ul class="resultats">
+      <li><b>CEIP Mestre Lluís Andreu</b>Va estudiar la tortuga mora, una espècie en perill d’extinció, i en va fer materials de divulgació.</li>
+      <li><b>CEIP Sant Ferran de ses Roques</b>Va treballar la recuperació de l’herba dels trucadors i ho va acabar amb una replantació.</li>
+      <li><b>Cloenda al Cinema de Formentera</b>El 17 d’abril, amb alumnes, docents i famílies.</li>
+    </ul>
+    <p class="mes-info"><a href="https://www.caib.es/sites/formaciodelprofessorat/es/n/clausura/" target="_blank" rel="noopener">La notícia de la cloenda al web del Servei de Formació Permanent del Professorat</a></p>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>La jornada d’inici</h2>
+  <p class="lead">Dilluns 26 d’octubre, al Centre d’Interpretació de Can Marroig, els equips dels tres centres començaren el curs. Presentaren el programa l’equip del CEP i Guillem Mut Salvà, del Servei de Formació Permanent del Professorat. Carme Frau Lladó, geògrafa i formadora en aprenentatge servei, explicà els fonaments i experiències de l’ApS, i l’equip d’educació ambiental del Parc Natural va guiar la visita.</p>
+  <p class="mes-info"><a href="https://www.caib.es/sites/formaciodelprofessorat/ca/n/comenaa_laaps_a_lailla_de_formentera/" target="_blank" rel="noopener">La notícia de la jornada al web del Servei de Formació Permanent del Professorat</a></p>
+  <div class="fotos">
+    <figure><img src="https://lesmoes-create.github.io/illa-que-apren/aps/img/jornada-26-10-1.jpg" alt="Sessió de la jornada d’inici a la sala de Can Marroig" width="1050" height="1400" loading="lazy"></figure>
+    <figure><img src="https://lesmoes-create.github.io/illa-que-apren/aps/img/jornada-26-10-2.jpg" alt="Carme Frau Lladó durant la sessió" width="1050" height="1400" loading="lazy"></figure>
+    <figure><img src="https://lesmoes-create.github.io/illa-que-apren/aps/img/jornada-26-10-3.jpg" alt="Sargantana de les Pitiüses a Can Marroig" width="1050" height="1400" loading="lazy"></figure>
+    <figure><img src="https://lesmoes-create.github.io/illa-que-apren/aps/img/jornada-26-10-4.jpg" alt="La sala de Can Marroig oberta al Parc Natural" width="1050" height="1400" loading="lazy"></figure>
+    <figure><img src="https://lesmoes-create.github.io/illa-que-apren/aps/img/jornada-26-10-5.jpg" alt="L’equip d’educació ambiental del Parc Natural amb els docents" width="1050" height="1400" loading="lazy"></figure>
+  </div>
+  <p class="cap">Fotografies publicades amb el permís de les persones que hi apareixen.</p>
+
+  <h3 style="margin-top:40px">El que ens emportam</h3>
+  <ul class="claus">
+    <li><b>Primer, la necessitat</b>El servei i els continguts arriben després. No es forcen al principi del projecte.</li>
+    <li><b>Poques trobades, ben aprofitades</b>Poques sessions de tots els centres durant el curs, en llocs agradables que no siguin de cap centre.</li>
+    <li><b>Tot el centre a bord</b>Les direccions i les caps d’estudis, dins el projecte des del primer dia.</li>
+    <li><b>Acompanyar és escoltar</b>Qui acompanya escolta i conta experiències viscudes, no teoria.</li>
+  </ul>
+</section>
+
+<section class="sec" id="com-es-fa">
+  <div class="cf-cap">
+    <div>
+      <h2>Com es fa un projecte d’aprenentatge servei</h2>
+      <p class="lead">La proposta de Carme Frau Lladó a la jornada d’inici: un camí en tres moments. És una guia, no una recepta, i cada centre l’adapta al seu grup.</p>
+    </div>
+    <img class="ink gp" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/gravat-dona-filant.webp" alt="Gravat d’una dona filant llana, asseguda davant una paret seca" width="717" height="900" loading="lazy">
+  </div>
+  <ol class="cami">
+    <li class="etapa e1">
+      <div class="fita"><span class="num">1</span></div>
+      <h3>Per començar</h3><p class="sub">El centre i el docent preparen el terreny.</p>
+      <ul>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"></path> <path d="M21 21l-6 -6"></path></svg><span>Detectar una necessitat de l’entorn</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7"></path> <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3"></path> <path d="M9.7 17l4.6 0"></path></svg><span>Pensar quin servei hi respon</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path> <path d="M8 21v-1a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v1"></path> <path d="M15 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path> <path d="M17 10h2a2 2 0 0 1 2 2v1"></path> <path d="M5 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path> <path d="M3 13v-1a2 2 0 0 1 2 -2h2"></path></svg><span>Cercar entitats amb qui col·laborar</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"></path> <path d="M16 3l0 4"></path> <path d="M8 3l0 4"></path> <path d="M4 11l16 0"></path> <path d="M8 15h2v2h-2z"></path></svg><span>Planificar: aprenentatges i servei lligats</span></li>
+      </ul>
+    </li>
+    <li class="etapa e2">
+      <div class="fita"><span class="num">2</span></div>
+      <h3>Amb l’alumnat</h3><p class="sub">L’alumnat aprèn fent i fa el servei.</p>
+      <ul>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1"></path></svg><span>Reflexionar sobre la necessitat i motivar</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9l-10 -4l-10 4l10 4l10 -4v6"></path> <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4"></path></svg><span>Acompanyar els aprenentatges</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2"></path> <path d="M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z"></path> <path d="M9 14l2 2l4 -4"></path></svg><span>Preparar el servei</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572"></path> <path d="M12 6l-3.293 3.293a1 1 0 0 0 0 1.414l.543 .543c.69 .69 1.81 .69 2.5 0l1 -1a3.182 3.182 0 0 1 4.5 0l2.25 2.25"></path> <path d="M12.5 15.5l2 2"></path> <path d="M15 13l2 2"></path></svg><span>Dur a terme el servei</span></li>
+      </ul>
+    </li>
+    <li class="etapa e3">
+      <div class="fita"><span class="num">3</span></div>
+      <h3>Per acabar</h3><p class="sub">Es tanca el cercle i es mira enrere.</p>
+      <ul>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a3 3 0 0 1 0 6"></path> <path d="M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5"></path> <path d="M12 8h0l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8"></path></svg><span>Comunicar el que s’ha fet</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h2"></path> <path d="M5 4v2"></path> <path d="M11.5 4l-.5 2"></path> <path d="M18 5h2"></path> <path d="M19 4v2"></path> <path d="M15 9l-1 1"></path> <path d="M18 13l2 -.5"></path> <path d="M18 19h2"></path> <path d="M19 18v2"></path> <path d="M14 16.518l-6.518 -6.518l-4.39 9.58a1 1 0 0 0 1.329 1.329l9.579 -4.39z"></path></svg><span>Celebrar i reconèixer la feina</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"></path> <path d="M9 10l.01 0"></path> <path d="M15 10l.01 0"></path> <path d="M9.5 15a3.5 3.5 0 0 0 5 0"></path></svg><span>Reflexionar sobre el sentit del projecte</span></li>
+        <li><svg class="pi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path> <path d="M9 9m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path> <path d="M19 7m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path> <path d="M14 15m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"></path> <path d="M10.16 10.62l2.34 2.88"></path> <path d="M15.088 13.328l2.837 -4.586"></path></svg><span>Avaluar i proposar millores</span></li>
+      </ul>
+    </li>
+  </ol>
+  <div class="servei">
+    <div class="servei-t"><h3>Quin servei pot fer l’alumnat?</h3><p class="servei-p">La <a href="https://csv.caib.es/concsvfront/view.xhtml?hash=97fc4dc99435e9c4f53774de108303c7eb9e760d1c87794797fd99f43df91a6a" target="_blank" rel="noopener">Instrucció del programa</a> situa el servei al Parc Natural, al Centre de dia i als centres per a majors de Formentera, perquè l’alumnat participi en la vida de la comunitat.</p><img class="ink gp" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/gravat-salines.webp" alt="Gravat de les salines, amb un munt de sal i un rasclet" width="1000" height="665" loading="lazy"></div>
+    <ul class="tipus">
+      <li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13l-2 -2"></path> <path d="M12 12l2 -2"></path> <path d="M12 21v-13"></path> <path d="M9.824 16a3 3 0 0 1 -2.743 -3.69a3 3 0 0 1 .304 -4.833a3 3 0 0 1 4.615 -3.707a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833a3 3 0 0 1 -2.919 3.695h-4z"></path></svg><b>Cuidar el medi natural</b><span>Al Parc Natural de ses Salines: biodiversitat, regeneració de dunes, caixes niu, reforestacions.</span></li>
+      <li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21l-1 -4l-2 -3v-6"></path> <path d="M5 14l-1 -3l4 -3l3 2l3 .5"></path> <path d="M8 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path> <path d="M7 17l-2 4"></path> <path d="M16 21v-8.5a1.5 1.5 0 0 1 3 0v.5"></path></svg><b>Amb els majors de l’illa</b><span>Al Centre de dia i als centres per a majors: relació entre generacions, la memòria dels majors i la convivència.</span></li>
+      <li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 18l2 -13l2 -2l2 2l2 13"></path> <path d="M5 21v-3h14v3"></path> <path d="M3 21l18 0"></path></svg><b>Patrimoni i memòria</b><span>Restaurar elements patrimonials, senyalitzar camins i recollir el patrimoni immaterial de la comunitat.</span></li>
+      <li><svg class="ti" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a3 3 0 0 1 0 6"></path> <path d="M10 8v11a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5"></path> <path d="M12 8h0l4.524 -3.77a.9 .9 0 0 1 1.476 .692v12.156a.9 .9 0 0 1 -1.476 .692l-4.524 -3.77h-8a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h8"></path></svg><b>Sensibilitzar la comunitat</b><span>Campanyes de consum responsable o sobre espècies invasores, i difondre el que s’ha fet.</span></li>
+    </ul>
+  </div>
+  <div class="xarxa">
+    <h3>Cap projecte va tot sol</h3>
+    <p class="xarxa-t">Al voltant de cada projecte hi ha una xarxa. Com més fils, més servei.</p>
+    <div class="hub">
+      <svg class="fils" viewBox="0 0 100 100" aria-hidden="true"><line x1="50" y1="50" x2="50.0" y2="12.0"></line><line x1="50" y1="50" x2="79.7" y2="26.3"></line><line x1="50" y1="50" x2="87.0" y2="58.5"></line><line x1="50" y1="50" x2="66.5" y2="84.2"></line><line x1="50" y1="50" x2="33.5" y2="84.2"></line><line x1="50" y1="50" x2="13.0" y2="58.5"></line><line x1="50" y1="50" x2="20.3" y2="26.3"></line></svg>
+      <div class="nucli"><b>El projecte</b><span>alumnat i docents</span></div>
+      <ul><li style="left:50.0%;top:12.0%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9l-10 -4l-10 4l10 4l10 -4v6"></path> <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4"></path></svg></span><b>El centre</b></li><li style="left:79.7%;top:26.3%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12l-9 -9l-9 9h2v7a2 2 0 0 0 2 2h6"></path> <path d="M9 21v-6a2 2 0 0 1 2 -2h2c.39 0 .754 .112 1.061 .304"></path> <path d="M19 21.5l2.518 -2.58a1.74 1.74 0 0 0 0 -2.413a1.627 1.627 0 0 0 -2.346 0l-.168 .172l-.168 -.172a1.627 1.627 0 0 0 -2.346 0a1.74 1.74 0 0 0 0 2.412l2.51 2.59z"></path></svg></span><b>Les famílies</b></li><li style="left:87.0%;top:58.5%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13l-2 -2"></path> <path d="M12 12l2 -2"></path> <path d="M12 21v-13"></path> <path d="M9.824 16a3 3 0 0 1 -2.743 -3.69a3 3 0 0 1 .304 -4.833a3 3 0 0 1 4.615 -3.707a3 3 0 0 1 4.614 3.707a3 3 0 0 1 .305 4.833a3 3 0 0 1 -2.919 3.695h-4z"></path></svg></span><b>Parc Natural</b></li><li style="left:66.5%;top:84.2%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21l-1 -4l-2 -3v-6"></path> <path d="M5 14l-1 -3l4 -3l3 2l3 .5"></path> <path d="M8 4m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0"></path> <path d="M7 17l-2 4"></path> <path d="M16 21v-8.5a1.5 1.5 0 0 1 3 0v.5"></path></svg></span><b>Centre de dia i majors</b></li><li style="left:33.5%;top:84.2%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9l5 5v7h-5v-4m0 4h-5v-7l5 -5m1 1v-6a1 1 0 0 1 1 -1h10a1 1 0 0 1 1 1v17h-8"></path> <path d="M13 7l0 .01"></path> <path d="M17 7l0 .01"></path> <path d="M17 11l0 .01"></path> <path d="M17 15l0 .01"></path></svg></span><b>Consell de Formentera</b></li><li style="left:13.0%;top:58.5%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4l18 0"></path> <path d="M4 4v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-10"></path> <path d="M12 16l0 4"></path> <path d="M9 20l6 0"></path> <path d="M8 12l3 -3l2 2l3 -3"></path></svg></span><b>CEP</b></li><li style="left:20.3%;top:26.3%"><span class="nb"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path> <path d="M8 21v-1a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v1"></path> <path d="M15 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path> <path d="M17 10h2a2 2 0 0 1 2 2v1"></path> <path d="M5 5a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"></path> <path d="M3 13v-1a2 2 0 0 1 2 -2h2"></path></svg></span><b>La comunitat</b></li></ul>
+    </div>
+  </div>
+  <div class="cf-links">
+  <a class="btn" href="https://lesmoes-create.github.io/illa-que-apren/aps/docs/material-jornada-inici-carme-frau.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"></path><path d="M9 9l1 0"></path><path d="M9 13l6 0"></path><path d="M9 17l6 0"></path></svg>Material de treball i fitxa del projecte (PDF)</a>
+  <a class="btn" href="https://apstramuntana.eu/author/carmefrau1/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15l6 -6"></path><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464"></path><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463"></path></svg>Experiències de Carme Frau a l’ApS Serra de Tramuntana</a>
+</div>
+</section>
+
+<section class="sec split rev" id="recorregut">
+  <div>
+    <h2>El recorregut del curs</h2>
+    <p class="lead">Del que ja hem fet al que ve: les reunions per posar en marxa el programa, les visites a cada centre per acompanyar el projecte de prop i les trobades de tots els centres per compartir-lo.</p>
+    <div class="lleg" aria-hidden="true"><span><i class="dot inst"></i>Preparació del programa</span><span><i class="dot ind"></i>Visita al centre</span><span><i class="dot grup"></i>Trobada de tots els centres</span><span><i class="dot fi"></i>Celebració</span></div>
+
+    <p class="fase">Fet fins ara</p>
+    <ol class="crono">
+      <li class="fet"><i class="dot inst" aria-hidden="true"></i><p class="quan">Juny<span class="estat">Fet</span></p><p class="que">El programa surt a la convocatòria</p><p class="det">L’ApS a l’illa de Formentera entra a la convocatòria unificada de programes de formació (BOIB núm. 69, de 2 de juny de 2026), amb una <a href="https://csv.caib.es/concsvfront/view.xhtml?hash=97fc4dc99435e9c4f53774de108303c7eb9e760d1c87794797fd99f43df91a6a" target="_blank" rel="noopener">instrucció pròpia</a>.</p></li>
+      <li class="fet"><i class="dot inst" aria-hidden="true"></i><p class="quan">16 de setembre<span class="estat">Fet</span></p><p class="que">Reunió amb el Servei de Formació Permanent del Professorat</p><p class="det">Amb Maria José i Guillem Mut, referents del programa ApS, tancam les convocatòries, les places i el calendari.</p></li>
+      <li class="fet"><i class="dot inst" aria-hidden="true"></i><p class="quan">18 de setembre<span class="estat">Fet</span></p><p class="que">Llançament de les formacions</p><p class="det">S’obren les inscripcions de la 360 i la 361 al Portal del personal, fins al 30 de setembre. La 363, del Col·legi Virgen Milagrosa, s’obre el 2 d’octubre.</p></li>
+      <li class="fet"><i class="dot inst" aria-hidden="true"></i><p class="quan">Setembre<span class="estat">Fet</span></p><p class="que">Visita a Can Marroig</p><p class="det">L’equip del CEP visita Can Marroig i parla amb les tècniques d’educació ambiental del Parc Natural per preparar la jornada d’inici i les visites de l’alumnat.</p></li>
+      <li class="fet"><i class="dot inst" aria-hidden="true"></i><p class="quan">25 de setembre<span class="estat">Fet</span></p><p class="que">Reunió amb el Consell de Formentera</p><p class="det">Amb la consellera d’Educació i Benestar Social acordam que el Consell pagui el transport de l’alumnat al Parc Natural, al centre de dia i als centres de majors.</p></li>
+      <li class="fet g"><i class="dot grup" aria-hidden="true"></i><p class="quan">26 d’octubre<span class="estat">Fet</span></p><p class="que">Jornada d’inici a Can Marroig</p><p class="det">Amb Carme Frau Lladó, el Servei de Formació Permanent del Professorat i l’equip d’educació ambiental del Parc Natural. El Parc demana més implicació dels centres que el curs passat, i les consultes dels centres al Parc passen pel CEP.</p></li>
+      <li class="fet"><i class="dot ind" aria-hidden="true"></i><p class="quan">16 i 18 de novembre<span class="estat">Fet</span></p><p class="que">Primera visita de seguiment als tres centres</p><p class="det">CEIP Mestre Lluís Andreu, CEIP Sant Ferran de ses Roques i Col·legi Virgen Milagrosa.</p></li>
+    </ol>
+
+    <p class="fase">El que ve</p>
+    <ol class="crono">
+      <li class="g"><i class="dot grup" aria-hidden="true"></i><p class="quan">Desembre</p><p class="que">Primera trobada de tots els centres, presencial</p><p class="det">Les emocions i l’entorn, la necessitat que ha detectat cada centre i les entitats amb què es pot fer feina.</p></li>
+      <li><i class="dot ind" aria-hidden="true"></i><p class="quan">Gener</p><p class="que">Visita a cada centre</p><p class="det">El servei: què farà l’alumnat i per a qui.</p></li>
+      <li class="g"><i class="dot grup" aria-hidden="true"></i><p class="quan">Març</p><p class="que">Segona trobada de tots els centres</p><p class="det">Posada en comú dels serveis, concreció de la celebració i avaluació del projecte.</p></li>
+      <li><i class="dot fi" aria-hidden="true"></i><p class="quan">Final d’abril</p><p class="que">Celebració i difusió</p><p class="det">Els centres mostren a l’illa el servei que han fet.</p></li>
+    </ol>
+    <p class="nota"><strong>Dates, llocs i horaris</strong> es coordinen amb els equips de cada centre i es publiquen aquí a mesura que es concreten.</p>
+  </div>
+  <figure class="sticky"><img class="ink gp" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/gravat-far-barbaria.webp" alt="Gravat del far des Cap de Barbaria al final del camí" width="900" height="650" loading="lazy"></figure>
+</section>
+
+<section class="sec" id="formacions">
+  <h2>Les formacions de cada centre</h2>
+  <p class="lead">Cada centre té la seva formació, de 30 hores. A la fitxa hi ha els continguts, els objectius i com es certifica.</p>
+  <div class="forms">
+    <a href="https://lesmoes-create.github.io/illa-que-apren/aps/docs/fitxa-361-ceip-sant-ferran.pdf" target="_blank" rel="noopener"><small>Esdeveniment 361</small><b>CEIP Sant Ferran de ses Roques</b><span>Fitxa (PDF) <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></span></a>
+    <a href="https://lesmoes-create.github.io/illa-que-apren/aps/docs/fitxa-360-ceip-mestre-lluis-andreu.pdf" target="_blank" rel="noopener"><small>Esdeveniment 360</small><b>CEIP Mestre Lluís Andreu</b><span>Fitxa (PDF) <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></span></a>
+    <a href="https://lesmoes-create.github.io/illa-que-apren/aps/docs/fitxa-363-cceip-virgen-milagrosa.pdf" target="_blank" rel="noopener"><small>Esdeveniment 363</small><b>Col·legi Virgen Milagrosa</b><span>Fitxa (PDF) <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l14 0"></path><path d="M13 18l6 -6"></path><path d="M13 6l6 6"></path></svg></span></a>
+  </div>
+</section>
+
+<section class="sec idees" id="idees">
+  <h2>Idees d’altres projectes</h2>
+  <p class="lead">El banc d’experiències del Centre Promotor d’Aprenentatge Servei recull més de 260 projectes fets a escoles, instituts i entitats. Aquests sis s’acosten al que fan els nostres centres: entorn natural, gent gran i patrimoni.</p>
+  <ul class="tria" id="tria"></ul>
+
+  <div class="cerca">
+    <h3>Cerca al banc d’experiències</h3>
+    <div class="filtres" id="ambits" role="group" aria-label="Àmbit del servei"></div>
+    <div class="camp">
+      <div><label for="q">Paraules del títol</label><input id="q" type="search" placeholder="hort, avis, platja" autocomplete="off"></div>
+      <div><label for="etapa">Etapa</label><select id="etapa"><option value="">Totes</option></select></div>
+    </div>
+    <p class="compte" id="compte" aria-live="polite"></p>
+    <ul class="llista" id="llista"></ul>
+    <button class="btn mes" type="button" id="mes" hidden="">Mostra’n més</button>
+  </div>
+  <p class="font">Font: <a href="https://aprenentatgeservei.cat/ca/experiencies/banc-experiencies/" target="_blank" rel="noopener">Banc d’experiències</a> del Centre Promotor d’Aprenentatge Servei, amb llicència <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Les fitxes s’obren al seu web.</p>
+</section>
+
+<section class="sec" id="documents">
+  <h2>Per llegir abans de començar</h2>
+  <p class="lead">La guia breu explica què és l’aprenentatge servei, què no és i com es reconeix un projecte ben fet. El tríptic resumeix el programa d’aquest curs.</p>
+  <div class="docs">
+    <div class="prog">
+      <a class="btn" href="https://lesmoes-create.github.io/illa-que-apren/aps/docs/guia-aps-cep-formentera.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"></path><path d="M9 9l1 0"></path><path d="M9 13l6 0"></path><path d="M9 17l6 0"></path></svg>Guia breu per als centres (PDF)</a>
+      <a class="btn" href="https://lesmoes-create.github.io/illa-que-apren/aps/docs/triptic-aps-formentera-2026-27.pdf" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"></path><path d="M9 9l1 0"></path><path d="M9 13l6 0"></path><path d="M9 17l6 0"></path></svg>Tríptic del programa (PDF)</a>
+      <a class="btn" href="https://csv.caib.es/concsvfront/view.xhtml?hash=97fc4dc99435e9c4f53774de108303c7eb9e760d1c87794797fd99f43df91a6a" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"></path><path d="M9 9l1 0"></path><path d="M9 13l6 0"></path><path d="M9 17l6 0"></path></svg>Instrucció del programa 2026-2027</a>
+      <img class="ink gp" src="https://lesmoes-create.github.io/illa-que-apren/aps/img/gravat-moli.webp" alt="Gravat d’un molí de vent de Formentera" width="1000" height="749" loading="lazy" style="margin-top:18px">
+    </div>
+    <div>
+      <p class="guies-cap">Guies del Centre Promotor d’Aprenentatge Servei</p>
+      <ul class="guies">
+        <li><a href="https://aprenentatgeservei.cat/site/assets/files/1897/aps_centres_educatius_3.pdf" target="_blank" rel="noopener"><b>Com fer ApS als centres educatius</b><small>Josep Maria Puig Rovira. Els deu passos bàsics per començar un projecte.</small></a></li>
+        <li><a href="https://aprenentatgeservei.cat/site/assets/files/1903/aps_gent_gran.pdf" target="_blank" rel="noopener"><b>Aprenentatge servei i gent gran</b><small>Anna Ramis. Les persones grans com a destinatàries i com a protagonistes del servei.</small></a></li>
+        <li><a href="https://aprenentatgeservei.cat/site/assets/files/1908/aps_avaluacio_aprenentatge-amb-annex_compressed.pdf" target="_blank" rel="noopener"><b>Avaluació dels aprenentatges en els projectes d’ApS</b><small>Roser Batlle (coord.). Recull pràctic de recursos per avaluar. Una de les guies que recomana Carme Frau.</small></a></li>
+        <li><a href="https://aprenentatgeservei.cat/site/assets/files/2215/guia-mapa-valors.pdf" target="_blank" rel="noopener"><b>Mapa de valors de l’ApS</b><small>Xus Martín, Josep Maria Puig i altres. Quins valors s’eduquen i en quin moment.</small></a></li>
+        <li><a href="https://aprenentatgeservei.cat/ca/recursos/guies-practiques/" target="_blank" rel="noopener"><b>Totes les guies i rúbriques</b><small>Guies generals, temàtiques i metodològiques al web del Centre Promotor.</small></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="share">
+  <p>Comparteix aquesta pàgina</p>
+  <a class="btn" href="https://wa.me/?text=Aprenentatge%20servei%20a%20l%E2%80%99illa%20de%20Formentera%20https%3A%2F%2Flesmoes-create.github.io%2Filla-que-apren%2Faps%2F" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9"></path><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1"></path></svg>WhatsApp</a>
+  <a class="btn" href="mailto:?subject=Aprenentatge%20servei%20a%20l%E2%80%99illa%20de%20Formentera&amp;body=https%3A%2F%2Flesmoes-create.github.io%2Filla-que-apren%2Faps%2F"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10z"></path><path d="M3 7l9 6l9 -6"></path></svg>Correu</a>
+  <button class="btn" type="button" id="copia"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 15l6 -6"></path><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464"></path><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463"></path></svg><span>Copia l’enllaç</span></button>
+</div>
+
+<p class="fonts">Programa d’experiència formativa del CEP de Formentera amb el Servei de Formació Permanent del Professorat. Línia estratègica 8, Entorn i sostenibilitat, del <a href="https://www.caib.es/eboibfront/ca/2024/11977/690727/resolucio-del-conseller-d-educacio-i-universitats-" target="_blank" rel="noopener">Pla quadriennal de formació permanent del professorat 2024-2028 (BOIB núm. 119, de 10/09/2024)</a>. Informació: <a href="mailto:cep@cepformentera.cat">cep@cepformentera.cat</a>.</p>
+
+
+</div></div>
+<script>
+
+(function () {
+  var ARROW = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z"/></svg>';
+  var PAS = 10, mostrats = PAS, B = null, ambit = -1;
+  var $ = function (id) { return document.getElementById(id); };
+  var AMP = String.fromCharCode(38); function esc(s) { return s.replace(new RegExp('[' + AMP + '<>"]', 'g'), function (c) { return c === '<' ? AMP + 'lt;' : c === '>' ? AMP + 'gt;' : c === '"' ? AMP + 'quot;' : AMP + 'amp;'; }); }
+  function norm(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function meta(r) { return r[1].map(function (i) { return B.A[i]; }).join(', ') + '. ' + r[2].map(function (i) { return B.E[i]; }).join(', '); }
+  function item(r) {
+    return '<li><a href="' + esc(B.pre + r[3]) + '" target="_blank" rel="noopener"><span><b>' + esc(r[0]) + '</b><small>' + esc(meta(r)) + '</small></span>' + ARROW + '</a></li>';
+  }
+  function pinta() {
+    var q = norm($('q').value.trim()), e = $('etapa').value;
+    var res = B.data.filter(function (r) {
+      if (ambit > -1) { if (r[1].indexOf(ambit) < 0) return false; }
+      if (e !== '') { if (r[2].indexOf(+e) < 0) return false; }
+      if (q) { if (norm(r[0]).indexOf(q) < 0) return false; }
+      return true;
+    });
+    $('compte').textContent = res.length === 1 ? '1 experiència' : res.length + ' experiències';
+    $('llista').innerHTML = res.length ? res.slice(0, mostrats).map(item).join('') : '<li class="buit">Cap experiència amb aquests filtres. Provau amb menys paraules o un altre àmbit.</li>';
+    $('mes').hidden = res.length <= mostrats;
+  }
+  function chip(label, val) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.textContent = label;
+    b.setAttribute('aria-pressed', val === ambit ? 'true' : 'false');
+    b.addEventListener('click', function () {
+      ambit = val; mostrats = PAS;
+      [].forEach.call($('ambits').children, function (c) { c.setAttribute('aria-pressed', 'false'); });
+      b.setAttribute('aria-pressed', 'true'); pinta();
+    });
+    return b;
+  }
+  fetch('https://lesmoes-create.github.io/illa-que-apren/aps/banc.json').then(function (r) { return r.json(); }).then(function (d) {
+    B = d;
+    $('tria').innerHTML = d.tria.map(function (i) { return item(d.data[i]); }).join('');
+    $('ambits').appendChild(chip('Tots', -1));
+    d.A.forEach(function (a, i) { $('ambits').appendChild(chip(a, i)); });
+    d.E.forEach(function (e, i) { var o = document.createElement('option'); o.value = i; o.textContent = e; $('etapa').appendChild(o); });
+    $('q').addEventListener('input', function () { mostrats = PAS; pinta(); });
+    $('etapa').addEventListener('change', function () { mostrats = PAS; pinta(); });
+    $('mes').addEventListener('click', function () { mostrats += PAS; pinta(); });
+    pinta();
+  }).catch(function () {
+    $('llista').innerHTML = '<li class="buit">No s’ha pogut carregar el banc. Podeu consultar-lo directament al <a href="https://aprenentatgeservei.cat/ca/experiencies/banc-experiencies/">web del Centre Promotor</a>.</li>';
+  });
+  $('copia').addEventListener('click', function () {
+    var t = this.querySelector('span');
+    navigator.clipboard.writeText('https://lesmoes-create.github.io/illa-que-apren/aps/').then(function () {
+      t.textContent = 'Enllaç copiat';
+      setTimeout(function () { t.textContent = 'Copia l’enllaç'; }, 2500);
+    });
+  });
+})();
+
+</script>
+<div class="addtoany_share_save_container addtoany_content addtoany_content_bottom"><div class="a2a_kit a2a_kit_size_32 addtoany_list" data-a2a-url="https://cepformentera.caib.es/itineraris-aprenentatge/aprenentatge-servei/" data-a2a-title="Aprenentatge servei a l’illa de Formentera"><a class="a2a_button_whatsapp" href="https://www.addtoany.com/add_to/whatsapp?linkurl=https%3A%2F%2Fcepformentera.caib.es%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F&amp;linkname=Aprenentatge%20servei%20a%20l%E2%80%99illa%20de%20Formentera" title="WhatsApp" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_email" href="https://www.addtoany.com/add_to/email?linkurl=https%3A%2F%2Fcepformentera.caib.es%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F&amp;linkname=Aprenentatge%20servei%20a%20l%E2%80%99illa%20de%20Formentera" title="Email" rel="nofollow noopener" target="_blank"></a><a class="a2a_button_copy_link" href="https://www.addtoany.com/add_to/copy_link?linkurl=https%3A%2F%2Fcepformentera.caib.es%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F&amp;linkname=Aprenentatge%20servei%20a%20l%E2%80%99illa%20de%20Formentera" title="Copy Link" rel="nofollow noopener" target="_blank"></a><a class="a2a_dd addtoany_share_save addtoany_share" href="https://www.addtoany.com/share"></a></div></div>                </div><!-- .entry-content -->
+
+                <footer class="entry-footer">
+					                </footer><!-- .entry-footer -->
+
+            </div><!-- .entry-body -->
+        </article><!-- #post -->
+		   
+        
+    
+	
+                    
+                                
+                </div><!-- .columns -->
+
+                	    
+        
+        
+        <div id="sidebar" class="sidebar large-3 small-12 pull-9 columns" role="complementary">
+            <div id="custom_html-23" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><meta property="og:image" content="https://cepformentera.caib.es/wp-content/uploads/sites/91/2026/10/og-cep-formentera.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="CEP de Formentera"><meta property="og:site_name" content="CEP de Formentera"><meta name="twitter:card" content="summary_large_image"><section class="cep-dir" aria-labelledby="cep-dir-t">
+<div class="cep-dir-hd"><span class="cep-dir-ic" aria-hidden="true"></span><div><p class="cep-dir-k">Important</p><h2 id="cep-dir-t" class="cep-dir-t">Per a equips directius i coordinació de formació</h2></div></div>
+<ul class="cep-dir-l" aria-live="polite"><li class="cep-dir-sk"></li><li class="cep-dir-sk"></li></ul>
+<a class="cep-dir-all" href="../../formacions/coordinacio-centres/index.html">Espai de coordinació</a>
+</section>
+<script>
+(function(){
+var box=document.currentScript.previousElementSibling;
+var list=box.querySelector(".cep-dir-l");
+var M=["gen.","febr.","març","abr.","maig","juny","jul.","ag.","set.","oct.","nov.","des."];
+function el(t,c,x){var e=document.createElement(t);if(c){e.className=c;}if(x){e.textContent=x;}return e;}
+fetch("/category/equips-directius/feed/",{credentials:"omit"}).then(function(r){return r.text();}).then(function(x){
+ var d=new DOMParser().parseFromString(x.replace(/^[\s\S]*?(<\?xml)/,"$1").trim(),"text/xml");
+ var it=[].slice.call(d.querySelectorAll("item")).slice(0,3);
+ list.textContent="";
+ if(!it.length){list.appendChild(el("li","cep-dir-e","Aviat hi trobareu les novetats que afecten els centres."));return;}
+ it.forEach(function(i,k){
+  var dt=new Date(i.querySelector("pubDate").textContent);
+  var li=el("li","cep-dir-i");li.style.setProperty("--k",k);
+  var a=el("a","");a.href=i.querySelector("link").textContent;
+  var age=(Date.now()-dt.getTime())/864e5;
+  if(age>-1){if(age<15){a.appendChild(el("span","cep-dir-new","Nou"));}}
+  a.appendChild(el("span","cep-dir-d",dt.getDate()+" "+M[dt.getMonth()]));
+  a.appendChild(el("span","cep-dir-n",i.querySelector("title").textContent));
+  li.appendChild(a);list.appendChild(li);
+ });
+}).catch(function(){list.textContent="";list.appendChild(el("li","cep-dir-e","No s'han pogut carregar les novetats. Torna-ho a provar més tard."));});
+})();
+</script>
+</div></div><div id="custom_html-15" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"></div></div><div id="custom_html-20" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><a class="cep-nou" href="../../itineraris-aprenentatge/index.html"><span class="cep-nou-img" aria-hidden="true"></span><span class="cep-nou-tx"><span class="cep-nou-k">Itinerari d'aprenentatge</span><span class="cep-nou-t">Formentera, illa que aprèn</span><span class="cep-nou-d">El que l'illa aprèn en conjunt.</span><span class="cep-nou-b">Explora l'itinerari <span aria-hidden="true">→</span></span></span></a>
+<nav class="cepq" aria-label="Accessos directes">
+<p class="cepq-t">Accessos directes</p>
+<a class="cepq-a q-form" href="../../formacions/index.html">Consulta les formacions</a>
+<a class="cepq-a q-itin" href="../../itineraris-aprenentatge/index.html">Explora els itineraris d'aprenentatge</a>
+<a class="cepq-a q-guies" href="../../guies-docents/index.html">Llegeix les guies docents</a>
+<a class="cepq-a q-eina" href="https://lesmoes-create.github.io/illa-que-apren/recursos/eina-lectura/index.html" target="_blank" rel="noopener">Crea una prova de lectura</a>
+<a class="cepq-a q-eines" href="../../eines-i-recursos/index.html">Descobreix eines i recursos</a>
+<a class="cepq-a q-res" href="../../reserva-i-prestec/index.html">Reserva un espai</a>
+</nav>
+<div class="cepq-c">
+<p class="cepq-t">Contacte</p>
+<p><a href="mailto:cep@cepformentera.cat">cep@cepformentera.cat</a><br>628 010 092</p>
+<p>Porto-salè, 87<br>07860 Formentera</p>
+</div>
+<!-- cepdock -->
+<style>.cepdk{position:fixed;right:18px;bottom:18px;z-index:99995;display:flex;flex-direction:column;gap:8px;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .25s,transform .25s;font-family:Barlow,"Segoe UI",Arial,sans-serif}.cepdk.on{opacity:1;transform:none;pointer-events:auto}.cepdk a{display:flex;align-items:center;gap:10px;background:#fff;color:#003570!important;border:1.5px solid #D6DEE8;border-radius:999px;padding:9px 16px 9px 12px;font-size:16px;font-weight:600;text-decoration:none!important;box-shadow:0 8px 20px -10px rgba(0,53,112,.45)}.cepdk a:hover,.cepdk a:focus{background:#FECD00;border-color:#FECD00}.cepdk a:focus{outline:3px solid #003570;outline-offset:2px}@media(max-width:700px){.cepdk{right:10px;bottom:10px}.cepdk a span{display:none}.cepdk a{padding:11px}}@media(prefers-reduced-motion:reduce){.cepdk{transition:none}}</style>
+<nav class="cepdk" id="cepdk" aria-label="Accessos rapids"><a href="https://cepformentera.github.io/calendari-advent-2026/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z"/><path d="M16 3l0 4"/><path d="M8 3l0 4"/><path d="M4 11l16 0"/><path d="M8 15h2v2h-2z"/></svg><span>Calendari d'Advent</span></a><a href="../../itineraris-aprenentatge/index.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0"/><path d="M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4z"/><path d="M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5"/></svg><span>Itineraris</span></a><a href="../../formacions/convocatories/index.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 5.5l1.5 1.5l2.5 -2.5"/><path d="M3.5 11.5l1.5 1.5l2.5 -2.5"/><path d="M3.5 17.5l1.5 1.5l2.5 -2.5"/><path d="M11 6l9 0"/><path d="M11 12l9 0"/><path d="M11 18l9 0"/></svg><span>Formacions obertes</span></a><a href="../../fites-de-la-setmana/index.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 14h14l-4.5 -4.5l4.5 -4.5h-14v16" /></svg><span>Fites de la setmana</span></a></nav>
+<script>(function(){var d=document.getElementById("cepdk");if(d){var f=function(){if(window.scrollY>650){d.classList.add("on")}else{d.classList.remove("on")}};window.addEventListener("scroll",f,{passive:true});f()}})();</script>
+<!-- /cepdock --></div></div><div id="custom_html-25" class="widget_text widget widget_custom_html"><div class="textwidget custom-html-widget"><style>.ceptl{background:#fff;border:1.5px solid #D6DEE8;border-radius:20px;padding:22px 20px 18px;font-family:Barlow,"Segoe UI",Arial,sans-serif;color:#0B1B33}.ceptl *{box-sizing:border-box;box-shadow:none!important}.ceptl h2{font-family:"Barlow Condensed","Arial Narrow",sans-serif!important;font-weight:700!important;font-size:2rem!important;line-height:1.05!important;color:#003570!important;margin:0 0 8px!important;padding:0!important;border:0!important}.ceptl>p{font-size:18px!important;line-height:1.45!important;color:#44546B;margin:0 0 14px!important}.ceptl-i{display:flex;gap:12px;padding:14px 0;border-top:1px solid #D6DEE8;text-decoration:none!important;color:inherit!important}.ceptl-ic{flex:0 0 46px;height:46px;border-radius:12px;background:#E3EEF8;color:#004B99;display:flex;align-items:center;justify-content:center}.ceptl-tx{display:block}.ceptl-t{display:block;font-weight:700;font-size:18px;line-height:1.2;color:#003570}.ceptl-w{display:block;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8F7A14;margin:3px 0 4px}.ceptl-d{display:block;font-size:16px;line-height:1.4;color:#44546B}.ceptl-i:hover .ceptl-t,.ceptl-i:focus .ceptl-t{text-decoration:underline}.ceptl-i:focus{outline:3px solid #FECD00;outline-offset:2px}.ceptl-n{font-size:16px;line-height:1.4;color:#44546B;border-top:1px solid #D6DEE8;margin:0!important;padding-top:12px}</style><section class="ceptl" aria-labelledby="ceptl-t"><h2 id="ceptl-t">Eines disponibles</h2><p>Eines per preparar proves de lectura, de gratis i sense registre. Obri l'eina, tria el curs i en cinc passes tens la prova.</p><a class="ceptl-i" href="https://lesmoes-create.github.io/illa-que-apren/recursos/eina-lectura/" target="_blank" rel="noopener"><span class="ceptl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0"/><path d="M3 6l0 13"/><path d="M12 6l0 13"/><path d="M21 6l0 13"/></svg></span><span class="ceptl-tx"><span class="ceptl-t">Comprensió lectora</span><span class="ceptl-w">De 3r de primària a 4t d'ESO</span><span class="ceptl-d">Tries el curs i el tema, copies el prompt a la teva IA i l'eina et maqueta la prova en Word amb el logo del centre.</span></span></a><a class="ceptl-i" href="https://lesmoes-create.github.io/illa-que-apren/recursos/eina-lectura-idiomes/" target="_blank" rel="noopener"><span class="ceptl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7"/><path d="M9 3v2c0 4.418 -2.239 8 -5 8"/><path d="M5 9c0 2.144 2.952 3.908 6.7 4"/><path d="M12 20l4 -9l4 9"/><path d="M19.1 18h-6.2"/></svg></span><span class="ceptl-tx"><span class="ceptl-t">Llengües estrangeres</span><span class="ceptl-w">Anglès, francès i alemany · en prova</span><span class="ceptl-d">El mateix procés, però el text es calibra pel nivell MECR del teu grup i no pel curs.</span></span></a><a class="ceptl-i" href="https://lesmoes-create.github.io/illa-que-apren/recursos/eina-infantil/" target="_blank" rel="noopener"><span class="ceptl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-6a2 2 0 1 1 4 0v6"/><path d="M3 13h4"/><path d="M10 8v6a2 2 0 1 0 4 0v-1a2 2 0 1 0 -4 0v1"/><path d="M20.732 12a2 2 0 0 0 -3.732 1v1a2 2 0 0 0 3.726 1.01"/></svg></span><span class="ceptl-tx"><span class="ceptl-t">Infantil</span><span class="ceptl-w">3, 4 i 5 anys · en prova</span><span class="ceptl-d">Un conte amb el vocabulari que torna, la conversa per entendre'l i cinc minuts de jocs de consciència fonològica.</span></span></a><a class="ceptl-i" href="https://lesmoes-create.github.io/illa-que-apren/recursos/eina-primer-cicle/" target="_blank" rel="noopener"><span class="ceptl-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13a7 7 0 1 0 14 0a7 7 0 0 0 -14 0z"/><path d="M14.5 10.5l-2.5 2.5"/><path d="M17 8l1 -1"/><path d="M14 3h-4"/></svg></span><span class="ceptl-tx"><span class="ceptl-t">Primer cicle</span><span class="ceptl-w">1r i 2n de primària · en prova</span><span class="ceptl-d">Una prova d'un minut de velocitat i precisió lectora, amb el full del docent i el registre que calcula les paraules correctes per minut.</span></span></a><p class="ceptl-n">No hi posis dades de l'alumnat: cap eina no en necessita.</p></section></div></div>        </div><!-- #sidebar -->
+        
+        
+    
+            </div><!-- .row -->
+        </div><!-- #content -->
+        
+                
+	</div><!-- #primary -->
+
+                
+        <footer id="footer" class="site-footer" role="contentinfo">
+        
+        		<div class="row">
+		<div class="large-12 small-12 columns">
+			<div class="inner-footer">
+				
+		            <div class="row">
+                <div class="large-12 small-12 columns">
+                    <div id="sidebar-footer" class="sidebar" role="complementary">
+                      <div id="socialmedia_widget-5" class="widget top-bar-widget large-6 columns widget_socialmedia_widget"><h4 class="widget-title">Segueix-nos!</h4><a class="fa fa-vimeo-square fa-2-5x" href="//vimeo.com/cepformentera" title="Vimeo" target="_blank"></a><a class="fa fa-instagram fa-2-5x" href="https://www.instagram.com/cepdeformentera/" title="Instagram" target="_blank"></a><a class="fa fa-envelope-square fa-2-5x" href="mailto:cep@cepformentera.cat" title="Correu"></a></div><div id="logo_centre_widget-7" class="widget top-bar-widget large-6 columns widget_logo_centre_widget">        <div class="targeta_id_centre row">
+                            <div class="large-12 small-12 columns logo_clear hide-for-small"> 
+                    <img id="logo_entity" src="../../wp-content/uploads/sites/91/2024/07/Logo-CEP_FORMENTERA.png">					
+                </div> 
+            
+                    <div class="large-12 small-12 columns logo_clear ">
+                <div class="vcard">
+                    <span id="tar-nomCentre">CEP de Formentera</span>
+                    <div class="adr">
+                        <span class="street-address">Porto-salè 87</span><br>
+                        <span class="postal-code">07860</span> 
+                        <span class="locality">Formentera</span>  
+                        <span class="region" title="Catalunya">Catalunya</span>
+                        <span class="country-name">Espanya</span>
+                        <div class="tel">
+                            <span>628010092   </span>
+                        </div>
+                                                            <a id="tar-mapa" target="_blank" href="https://www.google.com/maps/place/CEP+de+Formentera/@38.7076515,1.4257382,20z/data=!4m15!1m8!3m7!1s0x129959407a2392b9:0xbed39075cdf05ab7!2sAv.+Porto-Sal%C3%A8,+87,+07860+Sant+Francesc+de+Formentera,+Illes+Balears!3b1!8m2!3d38.7076017!4d1.425996!16s%2Fg%2F11v3j2_zfn!3m5!1s0x129959afa2d43367:0x854c14e8bbf84756!8m2!3d38.70764!4d1.425835!16s%2Fg%2F11h192hbx_?entry=ttu&g_ep=EgoyMDI2MDkxNi4wIKXMDSoASAFQAw%3D%3D">mapa</a>
+                                                                                    <span class="pipe" >|</span>
+                                                            <a id="tar-contacte" href="mailto:cep@cepformentera.cat">contacte</a>
+                                            </div>		 
+                </div>	
+            </div>		 
+        </div>
+        </div>                            </div><!-- #sidebar-footer -->
+                </div><!--.columns -->   
+            </div><!-- .row -->
+		       
+				</div><!-- .inner-footer -->
+			</div><!-- .columns -->
+	</div><!-- .row -->
+    
+
+    <div class="site-info">
+        <div class="row">
+            <div class="large-12 small-12 columns">
+                <div style="text-align:center" id="colophon">
+                    <p> <a target="_blank" href="https://www.caib.es/webgoib/av%C3%ADs-legal/">Avís legal</a> |
+                    <a target="_blank" href="https://ibtic.caib.es/avaries/web-centre-redols/guia-rapida-redols/">Sobre el web</a> |
+                    <span class="copyright">&copy;2026  Govern de les  Illes Balears | </span>
+                    <span class="site-source">Fet amb <a href=http://wordpress.org/>WordPress</a></span></p>
+                </div><!-- #colophon -->
+            </div><!-- .columns -->
+        </div><!-- .row -->
+    </div><!-- #site-info -->
+
+        
+        
+        </footer><!-- #footer -->
+        <div id='info-footer-mediaprint'>CEP de Formentera | https://cepformentera.caib.es</div>        
+    </div><!-- #main -->
+</div><!-- #page -->
+
+			<script>
+				// Used by Gallery Custom Links to handle tenacious Lightboxes
+				jQuery(document).ready(function () {
+
+					function mgclInit() {
+						if (jQuery.fn.off) {
+							jQuery('.no-lightbox, .no-lightbox img').off('click'); // jQuery 1.7+
+						}
+						else {
+							jQuery('.no-lightbox, .no-lightbox img').unbind('click'); // < jQuery 1.7
+						}
+						jQuery('a.no-lightbox').click(mgclOnClick);
+
+						if (jQuery.fn.off) {
+							jQuery('a.set-target').off('click'); // jQuery 1.7+
+						}
+						else {
+							jQuery('a.set-target').unbind('click'); // < jQuery 1.7
+						}
+						jQuery('a.set-target').click(mgclOnClick);
+					}
+
+					function mgclOnClick() {
+						if (!this.target || this.target == '' || this.target == '_self')
+							window.location = this.href;
+						else
+							window.open(this.href,this.target);
+						return false;
+					}
+
+					// From WP Gallery Custom Links
+					// Reduce the number of  conflicting lightboxes
+					function mgclAddLoadEvent(func) {
+						var oldOnload = window.onload;
+						if (typeof window.onload != 'function') {
+							window.onload = func;
+						} else {
+							window.onload = function() {
+								oldOnload();
+								func();
+							}
+						}
+					}
+
+					mgclAddLoadEvent(mgclInit);
+					mgclInit();
+
+				});
+			</script>
+			<div id="wpcp-error-message" class="msgmsg-box-wpcp hideme"><span>error: </span>Content is protected !!</div>
+	<script>
+	var timeout_result;
+	function show_wpcp_message(smessage)
+	{
+		if (smessage !== "")
+			{
+			var smessage_text = '<span>Alert: </span>'+smessage;
+			document.getElementById("wpcp-error-message").innerHTML = smessage_text;
+			document.getElementById("wpcp-error-message").className = "msgmsg-box-wpcp warning-wpcp showme";
+			clearTimeout(timeout_result);
+			timeout_result = setTimeout(hide_message, 3000);
+			}
+	}
+	function hide_message()
+	{
+		document.getElementById("wpcp-error-message").className = "msgmsg-box-wpcp warning-wpcp hideme";
+	}
+	</script>
+		<style>
+	@media print {
+	body * {display: none !important;}
+		body:after {
+		content: "You are not allowed to print preview this page, Thank you"; }
+	}
+	</style>
+		<style type="text/css">
+	#wpcp-error-message {
+	    direction: ltr;
+	    text-align: center;
+	    transition: opacity 900ms ease 0s;
+	    z-index: 99999999;
+	}
+	.hideme {
+    	opacity:0;
+    	visibility: hidden;
+	}
+	.showme {
+    	opacity:1;
+    	visibility: visible;
+	}
+	.msgmsg-box-wpcp {
+		border:1px solid #f5aca6;
+		border-radius: 10px;
+		color: #555;
+		font-family: Tahoma;
+		font-size: 11px;
+		margin: 10px;
+		padding: 10px 36px;
+		position: fixed;
+		width: 255px;
+		top: 50%;
+  		left: 50%;
+  		margin-top: -10px;
+  		margin-left: -130px;
+  		-webkit-box-shadow: 0px 0px 34px 2px rgba(242,191,191,1);
+		-moz-box-shadow: 0px 0px 34px 2px rgba(242,191,191,1);
+		box-shadow: 0px 0px 34px 2px rgba(242,191,191,1);
+	}
+	.msgmsg-box-wpcp span {
+		font-weight:bold;
+		text-transform:uppercase;
+	}
+		.warning-wpcp {
+		background:#ffecec url('https://cepformentera.caib.es/wp-content/plugins/wp-content-copy-protector/images/warning.png') no-repeat 10px 50%;
+	}
+    </style>
+<link rel='stylesheet' id='slideshow-jquery-image-gallery-stylesheet_functional-css'  href='../../wp-content/plugins/slideshow-jquery-image-gallery/style/SlideshowPlugin/functional.css' type='text/css' media='all' />
+<link rel='stylesheet' id='slideshow-jquery-image-gallery-stylesheet_style-light-css'  href='../../wp-content/plugins/slideshow-jquery-image-gallery/css/style-light.css' type='text/css' media='all' />
+<script type='text/javascript' src='../../wp-includes/js/jquery/ui/core.min.js' id='jquery-ui-core-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/jquery/ui/mouse.min.js' id='jquery-ui-mouse-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/jquery/ui/sortable.min.js' id='jquery-ui-sortable-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/hoverintent-js.min.js' id='hoverintent-js-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/admin-bar.min.js' id='admin-bar-js'></script>
+<script type='text/javascript' id='email-subscribers-js-extra'>
+/* <![CDATA[ */
+var es_data = {"messages":{"es_empty_email_notice":"Please enter email address","es_rate_limit_notice":"You need to wait for some time before subscribing again","es_single_optin_success_message":"Successfully Subscribed.","es_email_exists_notice":"Email Address already exists!","es_unexpected_error_notice":"Oops.. Unexpected error occurred.","es_invalid_email_notice":"Invalid email address","es_try_later_notice":"Please try after some time"},"es_ajax_url":"https:\/\/cepformentera.caib.es\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/email-subscribers/lite/public/js/email-subscribers-public.js' id='email-subscribers-js'></script>
+<script type='text/javascript' id='StrCPVisits_js_frontend-js-extra'>
+/* <![CDATA[ */
+var STR_CPVISITS = {"security":"537d5d5aaa","ajax_url":"https:\/\/cepformentera.caib.es\/wp-admin\/admin-ajax.php","text_page_name":"PAGE NAME","text_cannot_access_page_name":"Cannot access page name - try to flush server cache...","text_message":"MESSAGE","text_total_page_visits":"TOTAL PAGE VISITS","text_total_website_visits":"TOTAL WEBSITE VISITS"};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/page-visits-counter-lite/assets/frontend/page-visits-counter-lite-ajax.js' id='StrCPVisits_js_frontend-js'></script>
+<script type='text/javascript' src='//cdn.datatables.net/1.10.16/js/jquery.dataTables.min.js' id='datatable-js-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/comment-reply.min.js' id='comment-reply-js'></script>
+<script type='text/javascript' src='../../wp-content/themes/reactor/library/js/foundation.min.js' id='foundation-js-js'></script>
+<script type='text/javascript' src='../../wp-content/themes/reactor/library/js/mixitup.min.js' id='mixitup-js-js'></script>
+<script type='text/javascript' src='../../wp-content/themes/reactor/library/js/reactor.js' id='reactor-js-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/google-calendar-events/assets/generated/vendor/jquery.qtip.min.js' id='simcal-qtip-js'></script>
+<script type='text/javascript' id='simcal-default-calendar-js-extra'>
+/* <![CDATA[ */
+var simcal_default_calendar = {"ajax_url":"\/wp-admin\/admin-ajax.php","nonce":"eeb12fe276","locale":"ca","text_dir":"ltr","months":{"full":["gener","febrer","mar\u00e7","abril","maig","juny","juliol","agost","setembre","octubre","novembre","desembre"],"short":["gen.","febr.","mar\u00e7","abr.","maig","juny","jul.","ag.","set.","oct.","nov.","des."]},"days":{"full":["Diumenge","Dilluns","Dimarts","Dimecres","Dijous","Divendres","Dissabte"],"short":["Dg","Dl","Dt","Dc","Dj","Dv","Ds"]},"meridiem":{"AM":"AM","am":"am","PM":"PM","pm":"pm"}};
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/google-calendar-events/assets/generated/default-calendar.min.js' id='simcal-default-calendar-js'></script>
+<script type='text/javascript' src='../../wp-content/plugins/google-calendar-events/assets/generated/vendor/imagesloaded.pkgd.min.js' id='simplecalendar-imagesloaded-js'></script>
+<script type='text/javascript' src='../../wp-includes/js/wp-embed.min.js' id='wp-embed-js'></script>
+<script type='text/javascript' id='slideshow-jquery-image-gallery-script-js-extra'>
+/* <![CDATA[ */
+var SlideshowPluginSettings_3066 = {"animation":"crossFade","slideSpeed":"1","descriptionSpeed":"0.4","intervalSpeed":"6","slidesPerView":"1","maxWidth":"0","aspectRatio":"3:1","height":"220","imageBehaviour":"crop","showDescription":"false","hideDescription":"true","preserveSlideshowDimensions":"false","enableResponsiveness":"true","play":"true","loop":"true","pauseOnHover":"true","controllable":"true","hideNavigationButtons":"true","showPagination":"true","hidePagination":"true","controlPanel":"true","hideControlPanel":"true","waitUntilLoaded":"true","showLoadingIcon":"true","random":"false","avoidFilter":"true"};
+var slideshow_jquery_image_gallery_script_adminURL = "https:\/\/cepformentera.caib.es\/wp-admin\/";
+/* ]]> */
+</script>
+<script type='text/javascript' src='../../wp-content/plugins/slideshow-jquery-image-gallery/js/min/all.frontend.min.js' id='slideshow-jquery-image-gallery-script-js'></script>
+		<div id="wpadminbar" class="nojq nojs">
+							<a class="screen-reader-shortcut" href="#wp-toolbar" tabindex="1">Aneu a la barra d'eines</a>
+						<div class="quicklinks" id="wp-toolbar" role="navigation" aria-label="Barra d&#039;eines">
+				<ul id='wp-admin-bar-root-default' class="ab-top-menu"><li id='wp-admin-bar-gencat'><a class='ab-item' href='http://www.caib.es/govern/organigrama/area.do?coduo=7'><img title="Conselleria d'Educació i Formació Professional" src="../../wp-content/themes/reactor/custom-tac/imatges/LGovern.png"></a></li><li id='wp-admin-bar-recursosXTEC' class="menupop"><div class="ab-item ab-empty-item" aria-haspopup="true"><img src="../../wp-content/themes/reactor/custom-tac/imatges/Ieduca.png"></div><div class="ab-sub-wrapper"><ul id='wp-admin-bar-recursosXTEC-default' class="ab-submenu"><li id='wp-admin-bar-sinapsi'><a class='ab-item' href='http://coordinaciotic.ieduca.caib.es/'>CoordinacioTIC</a></li><li id='wp-admin-bar-gestib'><a class='ab-item' href='https://www3.caib.es/xestib/'>GestIB</a></li><li id='wp-admin-bar-portal'><a class='ab-item' href='https://www.caib.es/pfunciona/'>Portal del Personal</a></li><li id='wp-admin-bar-merli'><a class='ab-item' href='http://www.caib.es/sites/fp/ca/portada-77258/?campa=yes'>Formacio Professional</a></li><li id='wp-admin-bar-jclic'><a class='ab-item' href='https://www.caib.es/sites/convivexit/ca/convivencia/'>Convivexit</a></li><li id='wp-admin-bar-linkat'><a class='ab-item' href='http://www.consellescolarib.es'>Consell Escolar</a></li><li id='wp-admin-bar-odissea'><a class='ab-item' href='http://www.caib.es/sites/inspeccioeducativa/ca/pagina_dinici-41838/?campa=yes'>Inspeccio Educativa</a></li><li id='wp-admin-bar-agora'><a class='ab-item' href='https://iaqse.caib.es/'>IAQSE</a></li><li id='wp-admin-bar-edu365'><a class='ab-item' href='http://www.caib.es/sites/iqpib/ca/inici/?campa=yes'>IQPIB</a></li><li id='wp-admin-bar-edu3'><a class='ab-item' href='http://www.caib.es/sites/rumi/ca/presentacio_i_objectius-29905/?campa=yes'>RUMI</a></li><li id='wp-admin-bar-alexandria'><a class='ab-item' href='http://http//irie.uib.cat/'>IRIE</a></li><li id='wp-admin-bar-arc'><a class='ab-item' href='http://www.uib.cat'>UIB</a></li></ul></div></li><li id='wp-admin-bar-bp-login'><a class='ab-item' href='https://cepformentera.caib.es/wp-login.php?redirect_to=https%3A%2F%2Fcepformentera.caib.es%2Fitineraris-aprenentatge%2Faprenentatge-servei%2F'>Entra</a></li></ul>			</div>
+					</div>
+
+		
+		<!-- Cookie Notice plugin v2.5.5 by Hu-manity.co https://hu-manity.co/ -->
+		<div id="cookie-notice" role="dialog" class="cookie-notice-hidden cookie-revoke-hidden cn-position-bottom" aria-label="Cookie Notice" style="background-color: rgba(0,0,0,1);"><div class="cookie-notice-container" style="color: #fff"><span id="cn-notice-text" class="cn-text-container">Utilitzem cookies per garantir que us donem la millor experiència al nostre lloc web. Si continueu utilitzant aquest lloc, assumirem que us plau.</span><span id="cn-notice-buttons" class="cn-buttons-container"><a href="#" id="cn-accept-cookie" data-cookie-set="accept" class="cn-set-cookie cn-button" aria-label="D&#039;acord" style="background-color: #00a99d">D&#039;acord</a></span><span id="cn-close-notice" data-cookie-set="accept" class="cn-close-icon" title="No"></span></div>
+			
+		</div>
+		<!-- / Cookie Notice plugin -->
+<script>
+    
+function menu_toggle(){
+    $icon_menu=document.getElementById("icon-menu");
+    $menu_panel=document.getElementById("menu-panel");
+
+    if ($menu_panel.style.display=="inline-block") {
+      $menu_panel.style.display="none";
+      $icon_menu.setAttribute("class", "dashicons dashicons-menu");
+    } else {
+      $menu_panel.style.display="inline-block";
+      $icon_menu.setAttribute("class", "dashicons dashicons-no-alt");	
+      document.getElementById("icon-23").setAttribute("backgroundColor", "yellow");
+    }
+}
+
+function cerca_toggle(){
+    $icon_search  = document.getElementById("icon-search");
+    $search_panel = document.getElementById("search-panel");
+
+    if ($search_panel.style.display=="inline-block") {
+      $search_panel.style.display="none";
+      $icon_search.setAttribute("class", "dashicons dashicons-search");
+    } else {
+      $search_panel.style.display="inline-block";
+      $icon_search.setAttribute("class", "dashicons dashicons-no-alt");	
+      document.getElementById("icon-13").setAttribute("backgroundColor", "yellow");
+    }
+}
+
+</script>
+
+ 
+
+    <script type="text/javascript">
+        addFunction_onload(equalize_cards);
+    </script>
+
+
+</body>
+</html>
